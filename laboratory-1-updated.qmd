@@ -3,32 +3,32 @@
 ::: callout-note
 ## Objectives
 
--   Use the Bouyoucos hydrometer to determine soil particle distribution.
--   Use the textural triangle to determine the soil textural class name.
--   Use the texture by "feel" method to determine soil textural classes.
--   Determine soil color using Munsell notation.
--   Describe different soil structure characteristics and determine the horizon where most commonly found.
+- Use the Bouyoucos hydrometer to determine soil particle distribution.
+- Use the textural triangle to determine the soil textural class name.
+- Use the texture by "feel" method to determine soil textural classes.
+- Determine soil color using Munsell notation.
+- Describe different soil structure characteristics and determine the horizon where most commonly found.
 :::
 
 ::: callout-tip
 ## Key Words & Concepts
 
--   Texture
--   Loam
--   Silt
--   Textural Triangle
--   Hydrometer
--   "Feel" method
--   Munsell color
--   Aggregate
--   Iron Oxides
--   Peds
--   Granular
--   Platy
--   Angular Blocky
--   Subangular Blocky
--   Prismatic
--   Single-grained
+- Texture
+- Loam
+- Silt
+- Textural Triangle
+- Hydrometer
+- "Feel" method
+- Munsell color
+- Aggregate
+- Iron Oxides
+- Peds
+- Granular
+- Platy
+- Angular Blocky
+- Subangular Blocky
+- Prismatic
+- Single-grained
 :::
 
 ## INVESTIGATION A: Using a Hydrometer to Determine Particle Size
@@ -169,6 +169,7 @@ tab1.1 = summarysample_ht %>%
       set_outer_padding(0) %>% 
       set_number_format(0) %>% #this tells it how many decimals to print after any numbers
       set_bold(row = 1, col = everywhere) %>% #make header row bold
+      set_bold(row = 2, col = 2:3) %>% #bold 2nd and 3rd cells of row 2
       #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
       set_width(0.9) %>% #; 1 == full width
       set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%

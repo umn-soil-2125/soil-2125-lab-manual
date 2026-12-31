@@ -3,9 +3,9 @@
 ::: callout-note
 ## Objectives
 
--   Identify soil epipedons, subsurface diagnostic horizons.
--   Locate the 12 soil orders in the United States.
--   Break down a taxonomic soil name.
+- Identify soil epipedons, subsurface diagnostic horizons.
+- Locate the 12 soil orders in the United States.
+- Break down a taxonomic soil name.
 :::
 
 ## INVESTIGATION A: Soil Classification
@@ -596,7 +596,7 @@ Soil Suborder:                                 �
 
 ## INVESTIGATION B: Location of Soil Orders
 
-Use the large map in the lab to label the major soil order present at each boxed location in the U.S. (i.e. put the best choice of a soil order - using the numbers below - at that location in the box). There may be more than one location for some Orders and some locations may have more than one dominant Order -- just pick the most obvious one.
+Use the iPads in the lab to label the major soil order present at each boxed location in the U.S. (i.e. put the best choice of a soil order - using the numbers below - at that location in the box). There may be more than one location for some Orders and some locations may have more than one dominant Order -- just pick the most obvious one.
 
 ![Soil Orders in the USA](usa-soil-orders.png){#fig-usa}
 
@@ -656,14 +656,13 @@ There are twelve soil orders at the highest hierarchical level of soil taxonomy.
 
 Answer the following questions about soil names. Two examples are provided below.
 
-
 **EXAMPLE:** Name the order and suborder for the Okeechobee soil (Euic, hyperthermic, Hemic Haplosaprists).
 
-Order - *Histosol*; Suborder: *Saprist*
+|   Order - *Histosol*; Suborder: *Saprist*
 
 **EXAMPLE:** List two characteristics of the Okeechobee based on the suborder name.
 
-*Large accumulation of organic materials Sapric organic materials (well decomposed)*
+|   *Large accumulation of organic materials Sapric organic materials (well decomposed)*
 
 $$\\[0.05in]$$
 

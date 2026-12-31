@@ -3,22 +3,22 @@
 ::: callout-note
 ## Objectives
 
--   Observation of inoculated plates.
--   Understand concepts of redoximorphic features in soils.
--   Understand concepts in bioturbation.
+- Observation of inoculated plates.
+- Understand concepts of redoximorphic features in soils.
+- Understand concepts in bioturbation.
 :::
 
 ::: callout-tip
 ## Key Words & Concepts
 
--   Redoximorphic
--   Well-drained
--   Depletions
--   Aerobic
--   Poorly-drained
--   Bioturbation
--   Anaerobic
--   Concentration
+- Redoximorphic
+- Well-drained
+- Depletions
+- Aerobic
+- Poorly-drained
+- Bioturbation
+- Anaerobic
+- Concentration
 :::
 
 {{< pagebreak >}}
@@ -53,7 +53,7 @@ $$\\[0.25in]$$
 
 ## INVESTIGATION B: Observation of Redoximorphic Features in Mini-Monoliths
 
-Observe the mini-monolith labelled "Mottles" to see redoximorphic features (one kind of mottling in soils) that are zones of iron depletion and iron concentrations. These zones are formed when the soil is saturated for a period of time (the iron oxides (Fe3+) coating the mineral grains are reduced by anaerobic bacteria which use the Fe3+ as an electron acceptor, reducing it to Fe2+, which is colorless, soluble and mobile in the soil solution). If the soil is then dried out during a drier part of the year, the iron reoxidizes into concentrations, but the zones in between the concentrations where the Fe was depleted will still appear grey because they won't have iron oxide coatings.
+Observe the mini-monolith labelled "Mottles" to see redoximorphic features (one kind of mottling in soils) that are zones of iron depletion and iron concentrations. These zones are formed when the soil is saturated for a period of time; the iron oxides (Fe^3+^) coating the mineral grains are reduced by anaerobic bacteria which use Fe^3+^ as an electron acceptor, reducing it to Fe^2+^, which is colorless, soluble, and mobile in the soil solution. If the soil is then dried out during a drier part of the year, the iron reoxidizes into concentrations, but the zones in between the concentrations where the Fe was depleted will still appear grey because they won't have iron oxide coatings.
 
 Because redoximorphic features only form where the soil is saturated for a significant period of time during the year, when we see them in a soil profile, they give us a record of the highest depth that the soil is saturated at throughout the year. For this reason, redoximorphic features play a large role in field determinations of septic system design as well as wetland delineation.
 

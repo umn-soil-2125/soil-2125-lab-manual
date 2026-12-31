@@ -3,21 +3,21 @@
 ::: callout-note
 ## Objectives
 
--   Determine pH of soil slurries using a pH meter.
--   Test for carbonates using HCl.
--   Understand the source of negative sites for CEC and why cations exchange from the soil solution to the exchange sites.
--   Test for salinity using a conductivity meter.
+- Determine pH of soil slurries using a pH meter.
+- Test for carbonates using HCl.
+- Understand the source of negative sites for CEC and why cations exchange from the soil solution to the exchange sites.
+- Test for salinity using a conductivity meter.
 :::
 
 ::: callout-tip
 ## Key Words & Concepts
 
--   pH
--   Calcareous
--   Hydrochloric acid
--   Saline
--   CEC
--   Sodic
+- pH
+- Calcareous
+- Hydrochloric acid
+- Saline
+- CEC
+- Sodic
 :::
 
 {{< pagebreak >}}
@@ -90,7 +90,7 @@ library(dplyr)
 ## BUILD TABLE
 ################
 Sample <- c("", "1", "2", "3", "4", "5", "6", "7", "8")
-CEC <- c("(cmolc/kg, pH=7); Low < 10, Medium 10-100, High > 100", "", "", "", "", "", "", "", "")
+CEC <- c("(cmolc/kg, pH=7); **Low < 10, Medium 10-100, High > 100**", "", "", "", "", "", "", "", "")
 pH <- c("Acidic < 6, Near-neutral 6.5-7.5, or Alkaline > 7.5", "", "", "", "", "", "", "", "")
 Calcareous <- c("Contains CaCO3 AND/OR Na2CO3; Mark Yes/No", "", "", "", "", "", "", "", "")
 Salinity <- c("Saline/Non-saline", "", "", "", "", "", "", "", "")
@@ -127,8 +127,9 @@ tab1.1 = samplecec_ht %>%
       set_bottom_padding(row = 3:10, col= 1:5, 20) %>%
       set_top_padding(row = 3:10, col = 1:5, 20) %>%
       #set_row_height(c(0.02, 0.2, 0.2)) %>%
-      set_all_borders(brdr(1, "solid", "black"))
+      set_all_borders(brdr(1, "solid", "black")) %>%
       #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
+      set_markdown(row = 2, col = 2, value = TRUE)
 
 tab1.1
 ```
@@ -269,60 +270,6 @@ tab1.1
 Solutions of two dyes (Eosin red: negatively charged (-); and Methylene blue: positively charged (+)) were added to the soil in the filter and the leachate was collected in the flask.
 
 Explain the predominant color observed in the leachate after the solution filtered through the soil into the flask. What color do you see? What is the reason for this?
-
-{{< pagebreak >}}
-
-### Soil pH in Water and a Salt Solution
-
-```{r, echo = FALSE, message = FALSE, warning = FALSE}
-library(huxtable)
-library(dplyr)
-
-################
-## BUILD TABLE
-################
-SlurrypHinDistilledWater <- c("")
-SlurrypHinMgCl2 <- c("")
-
-slurrypH <- data.frame(SlurrypHinDistilledWater, SlurrypHinMgCl2)
-colnames(slurrypH) = c("Slurry pH in Distilled Water", "Slurry pH in MgCl2")
-
-col.num = 2
-row.num = 2 #including header
-
-################
-## SET AS HUXTABLE TYPE
-################
-slurrypH_ht <- as_hux(slurrypH)
-
-################
-## SET FORMATTING
-################
-#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
-
-tab1.1 = slurrypH_ht %>% 
-      set_all_padding(4) %>% 
-      set_outer_padding(0) %>% 
-      set_number_format(0) %>% #this tells it how many decimals to print after any numbers
-      set_bold(row = 1, col = everywhere) %>% #make header row bold
-      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
-      set_width(0.9) %>% #; 1 == full width
-      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
-      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
-      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
-      #set_col_width(c(0.3, 0.6)) %>%
-      set_latex_float(value = "h!") %>%
-      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
-      set_bottom_padding(row = 2, col= 1:2, 30) %>%
-      set_top_padding(row = 2, col = 1:2, 30) %>%
-      #set_row_height(c(0.02, 0.2, 0.2)) %>%
-      set_all_borders(brdr(1, "solid", "black"))
-      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
-
-tab1.1
-```
-
-Explain why adding a concentrated salt (which contains no H+ ions) would decrease the pH (increase the number of H+ ions in solution). HINT: Cation exchange plays a huge role! See Lecture 2.1 and 2.2 slides for more information.
 
 {{< pagebreak >}}
 

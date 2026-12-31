@@ -3,23 +3,23 @@
 ::: callout-note
 ## Objectives
 
--   Draw the structure of clay minerals.
--   Understand why the structure of the clay determines the soils physical and chemical properties.
--   Describe differences between 1:1 and 2:1 clay minerals.
+- Draw the structure of clay minerals.
+- Understand why the structure of the clay determines the soils physical and chemical properties.
+- Describe differences between 1:1 and 2:1 clay minerals.
 :::
 
 ::: callout-tip
 ## Key Words & Concepts
 
--   Kaolinite
--   Illite
--   1:1
--   Octahedral
--   Smectite
--   Expanding clay
--   Tetrahedral
--   Vermiculite
--   2:1
+- Kaolinite
+- Illite
+- 1:1
+- Octahedral
+- Smectite
+- Expanding clay
+- Tetrahedral
+- Vermiculite
+- 2:1
 :::
 
 ## INVESTIGATION A: 3-D Digitized and Model Clay Mineral Structures
@@ -121,7 +121,7 @@ $$\\[1in]$$
 ## INVESTIGATION C: Clay Mineral Charges
 
 1.  Insert the electrodes (which are connected to the battery) into the clay slurry.
-2.  Wait \~ 1-2 minutes.
+2.  Wait 2 minutes.
 3.  Pull the electrodes out and determine the charge (positive or negative) of the clay mineral in the beaker. Wires are attached to the electrodes of the battery -- black is positive and white is negative. The clay will be attracted to the opposite charge of the battery electrode (positive attracted to negative).
 4.  Clean the wires off once you are done with this investigation.
 
@@ -141,7 +141,7 @@ Observe each of the three tubes provided of a soil slurry (from a soil with a cl
 
 Record your observations of each tube in the table below. PAY ATTENTION TO THE CLARITY OF THE LIQUID AT THE TOP OF EACH TUBE. High clarity indicates the absence of suspended fine clay particles, while cloudy liquid indicates that clay particles are still floating around in suspension and have not settled out.
 
-**Record your observations of water clarity, depth to the settled soil particles from the top of the water column, and how easily you can see the “floccules” or conglomeration of clay particles caused by any introduced ions.**
+**Record your observations of water clarity, depth to the settled soil particles from the top of the water column, and how easily you can see the “floccules” or conglomeration of clay particles caused by any introduced ions.** Read the values on the Falcon tube starting from the bottom.
 
 ```{r, echo = FALSE, message = FALSE, warning = FALSE}
 library(huxtable)
@@ -215,8 +215,7 @@ $$\\[0.5in]$$
 
 ## INVESTIGATION F: Soil Texture, Mineralogy, and Cracking Behavior
 
-Two soils have been set out for you to look at. One is dominated by Kaolinite clays and one by Smectite clays. Both soils have a clay percentage greater than 35%. You should notice significant differences in cracking behavior when dried, which is related to both the
-texture (how much clay is in the soil) AND the mineralogy. Unlike the Kaolinite and Smectite clays in Investigation E, which are from mined geological deposits, these are real soil materials (dominated by each of these different clay types) and so they have color associated with them which is not due to the clay minerals alone.
+Two soils have been set out for you to look at. One is dominated by Kaolinite clays and one by Smectite clays. Both soils have a clay percentage greater than 35%. You should notice significant differences in cracking behavior when dried, which is related to both the texture (how much clay is in the soil) AND the mineralogy. Unlike the Kaolinite and Smectite clays in Investigation E, which are from mined geological deposits, these are real soil materials (dominated by each of these different clay types) and so they have color associated with them which is not due to the clay minerals alone.
 
 Note the wetted and dried samples of each and describe what you see in terms of its behavior. Describe the characteristics of each.
 

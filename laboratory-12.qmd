@@ -3,19 +3,19 @@
 ::: callout-note
 ## Objectives
 
--   Learn how to use the Universal Soil Loss Equation, USLE.
--   Determine the effect of crop management and cropping practices on soil loss.
+- Learn how to use the Universal Soil Loss Equation, USLE.
+- Determine the effect of crop management and cropping practices on soil loss.
 :::
 
 ::: callout-tip
 ## Key Words & Concepts
 
--   USLE
--   T
--   Conservation tillage
--   Conventional tillage
--   Crop management
--   Cropping practice
+- USLE
+- T
+- Conservation tillage
+- Conventional tillage
+- Crop management
+- Cropping practice
 :::
 
 ## INVESTIGATION A: Soil Water Erosion: Raindrop Impact
@@ -93,7 +93,7 @@ tab1.1
 
 ## INVESTIGATION C: Predicting Erosion with the Universal Soil Loss Equation
 
-Determine the erosion rates for the Seaton and Frontenac soils (located on the plaster landscape model). Use the white-painted lines and indicated lengths for the LS factor for the three erosion estimates. These soils are located in Winona County, MN. Instructions for finding each componenet of the USLE are listed on the next page.
+Determine the erosion rates for the Seaton and Frontenac soils (located on the plaster landscape model). Use the white-painted lines and indicated lengths for the LS factor for the three erosion estimates. These soils are located in Winona County, MN. **Instructions for finding each component of the USLE are listed on the next page.**
 
 $$
 USLE:\ A\ =\ R\ *\ K\ *\ LS\ *\ C\ *\ P
@@ -177,9 +177,9 @@ $$\\[0.1in]$$
 
 3.  LS is found as follows:
 
-     a. Measure the slope length on the plaster model by placing a ruler between the black lines on the laminated plastic marker at each location. Measure to the nearest 1/16 inch. Record your measurement in Table 2 below.
+     a. Measure the slope length on the plaster model by placing a ruler between the black lines on the laminated plastic marker at each location. Measure to the nearest 1/16 inch. Record your measurement in Table 2 on the next page.
 
-     b. Convert the measurement from Step 1 to feet. Multiply your measurement obtained in Step 1 using the horizontal scale factor (1:1,520), then divide by 12. Do this at each sampling location. Record your result in Table 2 below.
+     b. Convert the measurement from Step 1 to feet. Multiply your measurement obtained in Step 1 using the horizontal scale factor (1:1,520), then divide by 12. Do this at each sampling location. Record your result in Table 2 on the next page.
 
      c. Read the slope in degrees off the dial on the side of the clinometer (Figure 1) at each sampling location on the plaster model (the white lines). Some of the sampling sites on the model are not are not flat so the clinometer will tend to rock back and forth. Try to average the variation by finding a middle point. Record your reading in Table 2.
 
@@ -200,7 +200,7 @@ plot(hydrometer_test_video)
 
      e. Using the Extended LS Factor Table on the next page, find the slope in degrees in Column 1 corresponding to the corrected value obtained in Step 3d. Record the corresponding slope in percent from Column 2 in Table 2. You will need percent slope to determine P.
 
-     f. Continue moving across the row to the column that corresponds to the slope length in feet found in Step 3b and read the LS factor from the body of the table. There is no need to interpolate. Record the LS factor in Tables 1 and 2.
+     f. Continue moving across the row to the column that corresponds to the slope length in feet found in Step 3b and read the LS factor from the body of the table. There is no need to interpolate. **Record the LS factor in Tables 1 and 2.**
 
 4.  C and P are found in the corresponding tables in Investigation D (last page of book). Use the information given in the first column of Table 1.
 
@@ -267,7 +267,7 @@ tab1.1
 
 ## INVESTIGATION D: Modifying Soil Loss
 
-The tolerable soil loss for most soils in Minnesota is approximately 3 to 5 tons per acre per year. Which area(s) from Table 1 in Investigation C exceed T (circle two)?
+The tolerable soil loss for most soils in Minnesota is approximately 3 to 5 tons per acre per year. Which area(s) from Table 1 in Investigation A exceed T? Circle two.
 
 **Site 1**                                              **Site 2**                                               **Site 3**
 

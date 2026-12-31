@@ -3,21 +3,21 @@
 ::: callout-note
 ## Objectives
 
--   Understand bulk density, particle density, and porosity and make appropriate calculations for each.
--   Understand the relationship between soil color and organic matter.
--   Understand the relationship between bulk density, texture, and organic matter.
+- Understand bulk density, particle density, and porosity and make appropriate calculations for each.
+- Understand the relationship between soil color and organic matter.
+- Understand the relationship between bulk density, texture, and organic matter.
 :::
 
 ::: callout-tip
 ## Key Words & Concepts
 
--   Bulk density
--   Porosity
--   Particle density
--   WFPS
--   Sapric
--   Hemic
--   Fibric
+- Bulk density
+- Porosity
+- Particle density
+- WFPS
+- Sapric
+- Hemic
+- Fibric
 :::
 
 ## INVESTIGATION A: Bulk Density Measurements
@@ -404,7 +404,7 @@ tab1.1
 
 ### Experiential Observation of Organic Soil Material
 
-Pick up a chunk of the moist organic soil in the bucket. This soil is a decomposed peat from northern Minnesota. Rub the material between your fingers and notice how most of it rubs away or disappears. In a mineral soil, you would feel the mineral grains (sand, silt or clay).
+Pick up a chunk of the moist organic soil in the container. This soil is a decomposed peat from northern Minnesota. Rub the material between your fingers and notice how most of it rubs away or disappears. In a mineral soil, you would feel the mineral grains (sand, silt or clay).
 
 What is the definition of soil texture?
 

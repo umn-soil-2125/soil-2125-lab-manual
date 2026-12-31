@@ -3,26 +3,26 @@
 ::: callout-note
 ## Objectives
 
--   Understand the dynamics of the nitrogen cycle.
--   Observe nodules involved in symbiotic N2 fixation.
--   Understand the effect of biological activity and soil organic matter on aggregate stability.
--   Observe soil fauna.
--   Inoculate plates.
+- Understand the dynamics of the nitrogen cycle.
+- Observe nodules involved in symbiotic N2 fixation.
+- Understand the effect of biological activity and soil organic matter on aggregate stability.
+- Observe soil fauna.
+- Inoculate plates.
 :::
 
 ::: callout-tip
 ## Key Words & Concepts
 
--   Leaching
--   Nitrification
--   Mineralization
--   Denitrification
--   Volatilization
--   Aggregates
--   Microbial Gums
--   Symbiotic Fixation
--   Nodules
--   *Rhizobium*
+- Leaching
+- Nitrification
+- Mineralization
+- Denitrification
+- Volatilization
+- Aggregates
+- Microbial Gums
+- Symbiotic Fixation
+- Nodules
+- *Rhizobium*
 :::
 
 {{< pagebreak >}}
@@ -114,7 +114,8 @@ The ability of a soil aggregate to withstand disruption by water depends in larg
 4.  Observe differences between the aggregates in terms of their ability to withstand disruption by water. You should see that one of the aggregates "slakes" or falls apart significantly faster than the other.
 
 ::: callout-note
-##  Watch this video before you complete this investigation
+## Watch this video before you complete this investigation.
+
 ```{r, echo = FALSE, message = FALSE, warning = FALSE, out.width = "25%"}
 library(qrcode)
 
@@ -123,7 +124,6 @@ hydrometer_test_video <- qrcode::qr_code("https://youtube.com/watch?v=8Q3uqN-0rl
 plot(hydrometer_test_video)
 ```
 :::
-
 
 ```{r, echo = FALSE, message = FALSE, warning = FALSE}
 library(huxtable)

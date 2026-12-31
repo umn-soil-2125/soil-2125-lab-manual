@@ -3,25 +3,25 @@
 ::: callout-note
 ## Objectives
 
--   Identify rocks that are commonly found in Minnesota.
--   Observe and identify physical and chemical weathering processes.
--   Differentiate between soil horizons and soil transformation processes.
+- Identify rocks that are commonly found in Minnesota.
+- Observe and identify physical and chemical weathering processes.
+- Differentiate between soil horizons and soil transformation processes.
 :::
 
 ::: callout-tip
 ## Key Words & Concepts
 
--   Chelating
--   Exfoliation
--   Abrasion
--   Hydration
--   Hydrolysis
--   Effervescence
--   Hydroxides
--   Dissolution
--   Acidification
--   Oxidation/Reduction
--   Precipitated
+- Chelating
+- Exfoliation
+- Abrasion
+- Hydration
+- Hydrolysis
+- Effervescence
+- Hydroxides
+- Dissolution
+- Acidification
+- Oxidation/Reduction
+- Precipitated
 :::
 
 {{< pagebreak >}}
@@ -69,7 +69,7 @@ library(dplyr)
 ################
 ## BUILD TABLE
 ################
-Rock <- c("Granite is a common intrusive igneous rock of varying color and composition.", "Basalt is a common extrusive igneous rock that often “rusts” due to its high iron content (sometimes referred to as “mafic” because of its high magnesium and iron content).")
+Rock <- c("**Granite** is a common intrusive igneous rock of varying color and composition.", "**Basalt** is a common extrusive igneous rock that often “rusts” due to its high iron content (sometimes referred to as “mafic” because of its high magnesium and iron content).")
 PrincipleMinerals <- c("Quartz, Feldspar, Micas, Phosphates (Apatite)", "Fe and Mg-rich silicates (Amphiboles & Pyroxenes)")
 MajorElements <- c("Si, Al, O, K, Ca, P", "Al, O, K, Fe, Ca, Mg, some Si")
 DominantCharacteristics <- c("", "")
@@ -106,6 +106,7 @@ tab1.1 = igneousrock_ht %>%
       #set_bottom_padding(row = 2:3, col= 1:2, 60) %>%
       #set_top_padding(row = 2:3, col = 1:2, 60) %>%
       #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_markdown(row = 2:3, col = 1, value = TRUE) %>%
       set_all_borders(brdr(1, "solid", "black"))
       #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
 
@@ -125,7 +126,7 @@ library(dplyr)
 ################
 ## BUILD TABLE
 ################
-Rock <- c("Sandstone is essentially sand-size particles cemented together by calcite, silica, or iron oxides.", "Shale is derived from small particles (< 0.05 mm) that were deposited in slow-moving water.", "Limestone is a fine- grained chemical precipitate and is a common soil material in many Minnesota soils.")
+Rock <- c("**Sandstone** is essentially sand-size particles cemented together by calcite, silica, or iron oxides.", "**Shale** is derived from small particles (< 0.05 mm) that were deposited in slow-moving water.", "**Limestone** is a fine- grained chemical precipitate and is a common soil material in many Minnesota soils.")
 PrincipleMinerals <- c("Quartz, some Feldspars", "Quartz, Phyllosilicates, Calcite (CaCO3)", "Calcite (CaCO3), Dolomite (Ca/MgCO3)")
 MajorElements <- c("Si, O, K, Ca", "Si, Al, O, Ca", "Ca, Mg, C-inorganic")
 DominantCharacteristics <- c("", "", "")
@@ -162,6 +163,7 @@ tab1.1 = sedimentaryrock_ht %>%
       #set_bottom_padding(row = 2:3, col= 1:2, 60) %>%
       #set_top_padding(row = 2:3, col = 1:2, 60) %>%
       #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_markdown(row = 2:4, col = 1, value = TRUE) %>%
       set_all_borders(brdr(1, "solid", "black"))
       #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
 
@@ -181,7 +183,7 @@ library(dplyr)
 ################
 ## BUILD TABLE
 ################
-Rock <- c("Quartzite is formed from the metamorphism of quartz sandstone.", "Schist is formed by a continual metamorphosis of shale and often contains mica minerals.", "Gneiss may form from metamorphosed granite, or schist.")
+Rock <- c("**Quartzite** is formed from the metamorphism of quartz sandstone.", "**Schist** is formed by a continual metamorphosis of shale and often contains mica minerals.", "**Gneiss** may form from metamorphosed granite, or schist.")
 PrincipleMinerals <- c("Quartz, some Feldspars", "Micas", "Micas, Quartz, Feldspar")
 MajorElements <- c("Si, O, K, Ca", "Si, Al, O, K, Na", "Si, Al, O, K, Ca, Fe")
 DominantCharacteristics <- c("", "", "")
@@ -218,6 +220,7 @@ tab1.1 = metamorphicrock_ht %>%
       #set_bottom_padding(row = 2:3, col= 1:2, 60) %>%
       #set_top_padding(row = 2:3, col = 1:2, 60) %>%
       #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_markdown(row = 2:4, col = 1, value = TRUE) %>%
       set_all_borders(brdr(1, "solid", "black"))
       #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
 
@@ -350,15 +353,15 @@ tab1.1
 
 Physical weathering involves mechanical processes by which rocks exposed to weathering break down into smaller rocks or to their constituent minerals. Smaller rocks and particles are more susceptible to chemical weathering. Note that some sources of physical weathering can also be involved in chemical weathering.
 
--   **Abrasion**: Water carrying suspended rock fragments has a scouring action on surfaces. Examples are the grinding action of glaciers, gravel, pebbles and boulders moved along and constantly abraded by fast-flowing streams. Particles carried by wind also have a "sand-blasting" effect.
+- **Abrasion**: Water carrying suspended rock fragments has a scouring action on surfaces. Examples are the grinding action of glaciers, gravel, pebbles and boulders moved along and constantly abraded by fast-flowing streams. Particles carried by wind also have a "sand-blasting" effect.
 
--   **Wetting and drying**: Water penetrates into rocks and reacts with their constituent minerals resulting in recrystallization and increased stress. Wetting and drying is sometimes accompanied by shrinking and swelling, which also increasing internal stress.
+- **Wetting and drying**: Water penetrates into rocks and reacts with their constituent minerals resulting in recrystallization and increased stress. Wetting and drying is sometimes accompanied by shrinking and swelling, which also increasing internal stress.
 
--   **Freezing and thawing**: When water is trapped in the rock (or in cracks) repeated freezing and thawing results in forces of expansion and contraction (when water freezes, its volume increases by about 9%).
+- **Freezing and thawing**: When water is trapped in the rock (or in cracks) repeated freezing and thawing results in forces of expansion and contraction (when water freezes, its volume increases by about 9%).
 
--   **Heating and cooling**: Each different mineral in the rock will expand and contract by a different amount and at a different rate with surface-temperature fluctuations. With time, the stresses produced are sufficient to weaken the bonds along grain boundaries resulting in flaking off of rock fragments at the rock's surface.
+- **Heating and cooling**: Each different mineral in the rock will expand and contract by a different amount and at a different rate with surface-temperature fluctuations. With time, the stresses produced are sufficient to weaken the bonds along grain boundaries resulting in flaking off of rock fragments at the rock's surface.
 
--   **Unloading/Exfoliation**: Many rocks are formed at great depth under intense temperatures and pressures. As these rocks make their way to the surface and overlying rock is removed through erosion, some of the pressure is released. This release of pressure causes the rock to fracture horizontally. Cracks of this type increase in number as the rock reaches the surface.
+- **Unloading/Exfoliation**: Many rocks are formed at great depth under intense temperatures and pressures. As these rocks make their way to the surface and overlying rock is removed through erosion, some of the pressure is released. This release of pressure causes the rock to fracture horizontally. Cracks of this type increase in number as the rock reaches the surface.
 
 Observe the examples of physical weathering and complete the table below. **Using the descriptions above and images from lecture 3.1, record ONE POTENTIAL physical weathering process for each example.**
 
@@ -414,15 +417,15 @@ tab1.1
 
 Chemical weathering involves chemical processes by which rocks and minerals exposed to the weather undergo changes in composition or crystallinity, or are removed from the rock.
 
--   **Hydration**: Ions have the tendency to attract water molecules (hydrate) and dissociate when water is present. This kind of weathering happens in arid environments where salts are present.
+- **Hydration**: Ions have the tendency to attract water molecules (hydrate) and dissociate when water is present. This kind of weathering happens in arid environments where salts are present.
 
--   **Hydrolysis**: Water molecules at the rock's mineral surface dissociate into H^+^ and OH^-^ and the mobile H^+^ ions penetrate the rock's crystal lattice. This creates a charge imbalance that causes cations (e.g. Ca^2+^, Mg^2+^, K^+^ and Na^+^) to diffuse out.
+- **Hydrolysis**: Water molecules at the rock's mineral surface dissociate into H^+^ and OH^-^ and the mobile H^+^ ions penetrate the rock's crystal lattice. This creates a charge imbalance that causes cations (e.g. Ca^2+^, Mg^2+^, K^+^ and Na^+^) to diffuse out.
 
--   **Oxidation-Reduction**: Several primary minerals contain Fe^2+^ and Mn^2+^. In an oxidizing environment, Fe^2+^ is oxidized to Fe^3+^. The change in oxidation state changes the size of the ion resulting in internal stresses and accelerated weathering. Reduced iron (Fe^2+^) is soluble and can be removed from the rock or mineral, while oxidized iron (Fe^3+^) is insoluble and remains in place.
+- **Oxidation-Reduction**: Several primary minerals contain Fe^2+^ and Mn^2+^. In an oxidizing environment, Fe^2+^ is oxidized to Fe^3+^. The change in oxidation state changes the size of the ion resulting in internal stresses and accelerated weathering. Reduced iron (Fe^2+^) is soluble and can be removed from the rock or mineral, while oxidized iron (Fe^3+^) is insoluble and remains in place.
 
--   **Dissolution**: Occurs when the component minerals of rocks are dissolved by water. The dissolved material is transported away leaving a space in the rock.
+- **Dissolution**: Occurs when the component minerals of rocks are dissolved by water. The dissolved material is transported away leaving a space in the rock.
 
--   **Acidification**: Dissolving of calcium carbonate (limestone) in acidic groundwater or rainwater. One consequence of this process is the formation of caves in limestone areas.
+- **Acidification**: Dissolving of calcium carbonate (limestone) in acidic groundwater or rainwater. One consequence of this process is the formation of caves in limestone areas.
 
 Observe the examples of chemical weathering then complete the table below. **Using the descriptions above and images from lecture 3.1, record ONE POTENTIAL chemical weathering process for each example.**
 
@@ -478,13 +481,13 @@ tab1.1
 
 Biological weathering involves physical and chemical processes by which organisms weather rocks.
 
--   **Plant roots**: Woody plant rots, especially trees, can preferentially grow into fissures in rocks and split them apart as the roots grw and expand.
+- **Plant roots**: Woody plant rots, especially trees, can preferentially grow into fissures in rocks and split them apart as the roots grw and expand.
 
--   **Digging and crushing by animals**: Animals (including humans) assist in the physical breakdown of rocks by digging burrows, bioturbation, or even purposely crushing rock materials such as in many human activities.
+- **Digging and crushing by animals**: Animals (including humans) assist in the physical breakdown of rocks by digging burrows, bioturbation, or even purposely crushing rock materials such as in many human activities.
 
--   **Lichen**: Lichen play an important part in chemical weathering because they producing organic acids that act as chelating (chelate = claw, it is a compounds that "grabs" elements such as Fe) agents that trap the insoluble elements of the decomposing rock in soluble organo-metallic complexes and destroy the crystal structure of the component minerals.
+- **Lichen**: Lichen play an important part in chemical weathering because they producing organic acids that act as chelating (chelate = claw, it is a compounds that "grabs" elements such as Fe) agents that trap the insoluble elements of the decomposing rock in soluble organo-metallic complexes and destroy the crystal structure of the component minerals.
 
-Observe the examples of chemical weathering then complete the table below. **Using the descriptions above and images from lecture 3.1, record ONE POTENTIAL chemical weathering process for each example.**
+Observe the examples of biological weathering then complete the table below. **Using the descriptions above and images from lecture 3.1, record ONE POTENTIAL biological weathering process for each example.**
 
 ```{r, echo = FALSE, message = FALSE, warning = FALSE}
 library(huxtable)

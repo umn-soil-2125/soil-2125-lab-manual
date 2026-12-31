@@ -3,19 +3,19 @@
 ::: callout-note
 ## Objectives
 
--   Understand factors that affect nutrient management
--   Learn how to read a soil test report
--   Determine the best nutrient source to meet soil test nutrient recommendations
--   Observe the impact of lime and acid on high and low base saturation soils
--   Interact with personal soil samples to determine general idea of nitrate and pH levels
+- Understand factors that affect nutrient management
+- Learn how to read a soil test report
+- Determine the best nutrient source to meet soil test nutrient recommendations
+- Observe the impact of lime and acid on high and low base saturation soils
+- Interact with personal soil samples to determine general idea of nitrate and pH levels
 :::
 
 ::: callout-tip
 ## Key Words & Concepts
 
--   Nutrient management
--   Soil testing
--   Fertilizer grade
+- Nutrient management
+- Soil testing
+- Fertilizer grade
 :::
 
 {{< pagebreak >}}
@@ -76,7 +76,7 @@ tab1.1 = nutrientmineral_ht %>%
 tab1.1
 ```
 
-1.  The plant available form of phosphorus PO43- is an anion, yet phosphorus is not generally susceptible to leaching, unlike nitrogen. Why?
+1.  The plant available form of phosphorus PO~4~^3-^ is an anion, yet phosphorus is not generally susceptible to leaching, unlike nitrogen. Why?
 
 $$\\[0.5in]$$
 
@@ -96,7 +96,7 @@ Below are instructions for prepping two different setups for soil analysis using
 
 **Soil pH**
 
-1.  Locate your soil (check-in with TA on duty to provide your sample to you), 50 ml tube, DI water, pH strips.
+1.  Locate your soil (check-in with TA on duty to provide your sample to you), 50 mL tube, DI water, pH strips. If you do not have a soil sample, please use the sample provided in the 5 gallon bucket.
 
 2.  Fill the 50 ml tube with 10 ml of your soil.
 

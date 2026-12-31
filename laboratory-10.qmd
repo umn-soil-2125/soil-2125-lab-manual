@@ -3,20 +3,20 @@
 ::: callout-note
 ## Objectives
 
--   Understand components of a soil survey.
--   Use a legal land description to identify parcels of land.
+- Understand components of a soil survey.
+- Use a legal land description to identify parcels of land.
 :::
 
 ::: callout-tip
 ## Key Words & Concepts
 
--   Township
--   Range
--   Principal meridian
--   Section
--   Soil mapping unit
--   Soil name
--   Geographic information systems
+- Township
+- Range
+- Principal meridian
+- Section
+- Soil mapping unit
+- Soil name
+- Geographic information systems
 :::
 
 {{< pagebreak >}}
@@ -30,10 +30,10 @@ A legal description/land description is the method of locating and describing la
 
 Townships highlighted (with numbers written in the center) in Figure 7 include:
 
--   T4N, R4W
--   T3N, R3E
--   T1S, R2E
--   T3S, R4W
+- T4N, R4W
+- T3N, R3E
+- T1S, R2E
+- T3S, R4W
 
 The number after the T (township) gives the number of townships N or S of the Baseline, while the number after the R (range) gives the number of townships E or W of the Principal Meridian.
 
@@ -118,7 +118,7 @@ tab1.1
 5.  WSS will take you directly to that section.
 6.  Define the AOI for the parcel. Remember, the property is only the NE ¼ of the section.
 7.  Once the AOI is defined, click on the "Soil Map" tab to view the Soil Map.
-8.  Check to ensure you have identified the right parcel by comparing it to the figures on the last page of this document.
+8.  Check to ensure you have identified the right parcel by comparing it to the figures on the next page of this document.
 9.  Use information from properties and interpretations under the "Soil Data Explorer" tab to fill in the table below for each map unit. Navigate to each item then click "View Rating".
 
 #### Inventory of Soils in NE 1/4 of Section 10
