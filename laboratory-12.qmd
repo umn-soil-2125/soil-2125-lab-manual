@@ -1,120 +1,135 @@
-# **Soil Management: Physical**
+# **Soil Management: Chemical**
 
 ::: callout-note
 ## Objectives
 
-- Learn how to use the Universal Soil Loss Equation, USLE.
-- Determine the effect of crop management and cropping practices on soil loss.
+- Understand factors that affect nutrient management
+- Learn how to read a soil test report
+- Determine the best nutrient source to meet soil test nutrient recommendations
+- Observe the impact of lime and acid on high and low base saturation soils
+- Interact with personal soil samples to determine general idea of nitrate and pH levels
 :::
 
 ::: callout-tip
 ## Key Words & Concepts
 
-- USLE
-- T
-- Conservation tillage
-- Conventional tillage
-- Crop management
-- Cropping practice
+- Nutrient management
+- Soil testing
+- Fertilizer grade
 :::
 
-## INVESTIGATION A: Soil Water Erosion: Raindrop Impact
+{{< pagebreak >}}
 
-Soil erosion occurs naturally on all land. Soil erosion may proceed relatively unnoticed or it may occur at an alarming rate --- causing serious loss of topsoil. The loss of soil from farmlands is usually reflected in reduced crop production potential, lower surface water quality and damaged drainage networks.
+## INVESTIGATION A: Macronutrient Cycles
 
-**Raindrop Impact**
+For this investigation, we will consider N-P-K, three essential plant macronutrients. You may recognize these letters from bags of fertilizer in the hardware store or garden centers. We have gone over the Nitrogen cycle in detail as Nitrogen is ubiquitously the most limiting nutrient for plant growth. Phosphorus and Potassium undergo their own cycles which are unique processes. The following exercise will provide an opportunity to understand the characteristics and movement of these three major macronutrients.
 
-Spread a thin layer of each soil on separate pieces of paper. Hold the water dropper one foot above the surface of the soil-covered paper. Allow a single drop of water to fall from the dropper onto the soil. Observe the effects on the silty and sandy soils.
+Fill in the following information pertaining to the nutrient cycles.
 
-1.  What effect does the impact of the water have on each soil (explain any differences that you observe)?
+```{r, echo = FALSE, message = FALSE, warning = FALSE}
+library(huxtable)
+library(dplyr)
+
+################
+## BUILD TABLE
+################
+NutrientCycle <- c("N", "P", "K")
+MineralWeathering <- c("", "", "")
+SoilOrganicMatter <- c("", "", "")
+PlantAvailableForm <- c("", "", "")
+
+nutrientmineral <- data.frame(NutrientCycle, MineralWeathering, SoilOrganicMatter, PlantAvailableForm)
+colnames(nutrientmineral) = c("Nutrient Cycle", "Is Mineral Weathering a Factor? (Yes/No)", "Is Soil Organic Matter a Factor? (Yes/No)", "What is the Plant Available Form?")
+
+col.num = 4
+row.num = 4 #including header
+
+################
+## SET AS HUXTABLE TYPE
+################
+nutrientmineral_ht <- as_hux(nutrientmineral)
+
+################
+## SET FORMATTING
+################
+#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
+
+tab1.1 = nutrientmineral_ht %>% 
+      set_all_padding(4) %>% 
+      set_outer_padding(0) %>% 
+      set_number_format(0) %>% #this tells it how many decimals to print after any numbers
+      set_bold(row = 1, col = everywhere) %>% #make header row bold
+      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
+      set_width(0.9) %>% #; 1 == full width
+      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
+      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
+      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
+      #set_col_width(c(0.3, 0.6)) %>%
+      set_latex_float(value = "h!") %>%
+      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
+      set_bottom_padding(row = 2:4, col= 1:4, 20) %>%
+      set_top_padding(row = 2:4, col = 1:4, 20) %>%
+      #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_all_borders(brdr(1, "solid", "black"))
+      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
+
+tab1.1
+```
+
+1.  The plant available form of phosphorus PO~4~^3-^ is an anion, yet phosphorus is not generally susceptible to leaching, unlike nitrogen. Why?
+
+$$\\[0.5in]$$
+
+2.  How is potassium (K) availability controlled by mineral weathering?
+
+$$\\[0.5in]$$
+
+3.  In Minnesota, what is the best time to soil test for an accurate understanding of plant available nitrogen (N)?
 
 $$\\[0.25in]$$
 
-2.  How would the presence of plant cover change this?
-
 {{< pagebreak >}}
 
-## INVESTIGATION B: Soil Water Erosion: Residue Cover and Runoff
+## INVESTIGATION B: Estimating Soil pH and Nitrate Levels with Test Strips
 
-**Water Runoff**
+Below are instructions for prepping two different setups for soil analysis using pH and nitrate strips. **Preparing them in advance will be helpful to you as they need 10 mins before reading.** We are using test strips in the lab to provide a rapid indication of the pH and nitrate in your soil sample. However, note that for making detailed decisions regarding soil management and plant growth, you would want a more accurate, laboratory measurement of pH and nitrate.
 
-Pour just enough water (about ½ of the small beaker) into each funnel at the top of each column so that a small amount of water runs off the soil surface and collects in a larger beaker. Compare the difference in erosion between the uncovered and covered soil. Complete the following table.
+**Soil pH**
 
-```{r, echo = FALSE, message = FALSE, warning = FALSE}
-library(huxtable)
-library(dplyr)
+1.  Locate your soil (check-in with TA on duty to provide your sample to you), 50 mL tube, DI water, pH strips. If you do not have a soil sample, please use the soil provided in the 5 gallon bucket.
 
-################
-## BUILD TABLE
-################
-Soil <- c("Bare", "Crop, no residue", "100% residue cover", "Grass cover")
-Rate <- c("", "", "", "")
-Explanation <- c("", "", "", "")
+2.  Fill the 50 ml tube with 10 ml of your soil.
 
-soilrate <- data.frame(Soil, Rate, Explanation)
-colnames(soilrate) = c("Soil", "Rate (High/Moderate/Low)", "Explanation")
+3.  Saturate the soil with DI water and fill up to the 20 mL line. This makes a 1:1 ratio of soil/water.
 
-col.num = 3
-row.num = 5 #including header
+4.  Shake vigorously for roughly 30 sec and let sit for 10 mins.
 
-################
-## SET AS HUXTABLE TYPE
-################
-soilrate_ht <- as_hux(soilrate)
+5.  When ready to read, take a pH strip and dip into the tube. Try not to dip directly in the soil.
 
-################
-## SET FORMATTING
-################
-#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
+6.  The pH paper will react; line it up with the color chart to what closely matches the strip. Record your result.
 
-tab1.1 = soilrate_ht %>% 
-      set_all_padding(4) %>% 
-      set_outer_padding(0) %>% 
-      set_number_format(0) %>% #this tells it how many decimals to print after any numbers
-      set_bold(row = 1, col = everywhere) %>% #make header row bold
-      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
-      set_width(0.9) %>% #; 1 == full width
-      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
-      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
-      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
-      #set_col_width(c(0.3, 0.6)) %>%
-      set_latex_float(value = "h!") %>%
-      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
-      set_bottom_padding(row = 2:row.num, col= 1:col.num, 30) %>%
-      set_top_padding(row = 2:row.num, col = 1:col.num, 30) %>%
-      #set_row_height(c(0.02, 0.2, 0.2)) %>%
-      set_all_borders(brdr(1, "solid", "black"))
-      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
+**Nitrate**
 
-tab1.1
-```
+1.  Locate your soil (soil from same sample as for your pH reading), filter paper, funnel, catch receptacle, DI water, nitrate strip.
 
-{{< pagebreak >}}
+2.  Fold the filter paper into a cone shape. You can do this by folding it in half and then in half once more (making it into a quarter). Open the filter up to make a cone shape and place it in a funnel.
 
-## INVESTIGATION C: Predicting Erosion with the Universal Soil Loss Equation
+3.  Pre wet the paper by squirting DI water around it. It doesn't need to be saturated but wetting it will help the filtering go faster.
 
-Determine the erosion rates for the Seaton and Frontenac soils (located on the plaster landscape model). Use the white-painted lines and indicated lengths for the LS factor for the three erosion estimates. These soils are located in Winona County, MN. **Instructions for finding each component of the USLE are listed on the next page.**
+4.  Put a scoop of your soil (approximately one spoonful/scoop) into the filter and add water to the top of the filter line. It is very important that no soil overflows into the catch. It will make reading your result difficult.
+
+5.  Allow to sit for \~10 mins.
+
+6.  Use the bottom square of the nitrate strip to read result. It is very important that no soil gets on the strip, as you will not be able to see the color otherwise. Dip the strip into the clear liquid, wait 30 sec and record the range.
+
+**Estimated Nitrate-Nitrogen (NO~3~ -- N) in lbs /acre formula below.**
+
+Note that "NO~3~ -- N" does not mean subtract a value for N from a value for NO~3~; it just refers to the form of nitrogen, which is nitrate. It is pronounced as "nitrate nitrogen" and is one value - the value given by the test strip. Assume a bulk density of 1.0 g/cm^3^. Use 15 cm (\~6 inches) for depth.
 
 $$
-USLE:\ A\ =\ R\ *\ K\ *\ LS\ *\ C\ *\ P
+NO_{3}-N\ (lbs/ac) = \frac{(ppm\ extract\ NO_{3}-N)\ *\ (depth\ of\ soil\ sampled\ in\ cm)\ *\ (bulk\ density)\ *\ 0.89}{10}
 $$
 
-A = Soil loss in tons per acre
-
-R = Rainfall factor
-
-C = Crop management factor
-
-K = Soil erodibility factor (use surface values)
-
-LS = Slope length and slope steepness factor
-
-P = Erosion control practice factor
-
-T = Tolerable loss
-
-Complete the table below following steps 1 -- 5.
-
 ```{r, echo = FALSE, message = FALSE, warning = FALSE}
 library(huxtable)
 library(dplyr)
@@ -122,189 +137,27 @@ library(dplyr)
 ################
 ## BUILD TABLE
 ################
-Site <- c("Site 1: Corn-oats-pasture rotation; no conservation practices", "Site 2: Corn-soybean rotation; no conservation practices", "Site 3: Woodland; no conservation practices")
-R <- c("", "", "")
-K <- c("", "", "")
-LS <- c("", "", "")
-C <- c("", "", "")
-P <- c("", "", "")
-A <- c("", "", "")
-Total <- c("", "", "")
+ApproxpH <- c("")
+Approxnitrateppm <- c("")
+Approxnitratelbsac <- c("")
 
-usle <- data.frame(Site, R, K, LS, C, P, A, Total)
-colnames(usle) = c("", "R", "K", "LS", "C", "P", "A", "T")
-
-col.num = 8
-row.num = 4 #including header
-
-################
-## SET AS HUXTABLE TYPE
-################
-usle_ht <- as_hux(usle)
-
-################
-## SET FORMATTING
-################
-#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
-
-tab1.1 = usle_ht %>% 
-      set_all_padding(4) %>% 
-      set_outer_padding(0) %>% 
-      set_number_format(0) %>% #this tells it how many decimals to print after any numbers
-      set_bold(row = 1, col = everywhere) %>% #make header row bold
-      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
-      set_width(0.9) %>% #; 1 == full width
-      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
-      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
-      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
-      #set_col_width(c(0.3, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1)) %>%
-      set_latex_float(value = "h!") %>%
-      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
-      #set_bottom_padding(row = 2:3, col= 1:2, 60) %>%
-      #set_top_padding(row = 2:3, col = 1:2, 60) %>%
-      #set_row_height(c(0.02, 0.2, 0.2)) %>%
-      set_all_borders(brdr(1, "solid", "black"))
-      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
-
-tab1.1
-```
-
-$$\\[0.1in]$$
-
-1.  R is found on the laminated map in the lab.
-
-2.  K and T are found in the Winona County Soil Survey, Table 16, page 261.
-
-3.  LS is found as follows:
-
-     a. Measure the slope length on the plaster model by placing a ruler between the black lines on the laminated plastic marker at each location. Measure to the nearest 1/16 inch. Record your measurement in Table 2 on the next page.
-
-     b. Convert the measurement from Step 1 to feet. Multiply your measurement obtained in Step 1 using the horizontal scale factor (1:1,520), then divide by 12. Do this at each sampling location. Record your result in Table 2 on the next page.
-
-     c. Read the slope in degrees off the dial on the side of the clinometer (Figure 1) at each sampling location on the plaster model (the white lines). Some of the sampling sites on the model are not are not flat so the clinometer will tend to rock back and forth. Try to average the variation by finding a middle point. Record your reading in Table 2.
-
-::: callout-note
-## Watch this video on use of the clinometer
-
-```{r, echo = FALSE, message = FALSE, warning = FALSE, out.width = "15%"}
-#note - control plotting size with fig.width and fig.height in chunk option above - numbers are in inches. see here: https://bookdown.org/yihui/rmarkdown-cookbook/figure-size.html - out.width works!!!!!
-library(qrcode)
-
-hydrometer_test_video <- qrcode::qr_code("https://tinyurl.com/5nmhc9xm")
-#print(hydrometer_test_video)
-plot(hydrometer_test_video)
-```
-:::
-
-     d. Divide the measured slope obtained in Step 3c by 2 to correct for the vertical exaggeration of the model. For example, if you obtain a clinometer reading of 16° on the model, the corrected slope is 8° (16° ÷ 2 = 8°). Record your calculation in Table 2.
-
-     e. Using the Extended LS Factor Table on the next page, find the slope in degrees in Column 1 corresponding to the corrected value obtained in Step 3d. Record the corresponding slope in percent from Column 2 in Table 2. You will need percent slope to determine P.
-
-     f. Continue moving across the row to the column that corresponds to the slope length in feet found in Step 3b and read the LS factor from the body of the table. There is no need to interpolate. **Record the LS factor in Tables 1 and 2.**
-
-4.  C and P are found in the corresponding tables in Investigation D (last page of book). Use the information given in the first column of Table 1.
-
-5.  To obtain A, multiply R, K, LS, C, and P in Table 1.
-
-6.  Check with the lab TA to be sure your calculations of soil loss (A) for Investigation A are acceptable before going on to Investigation D.
-
-```{r, echo = FALSE, message = FALSE, warning = FALSE}
-library(huxtable)
-library(dplyr)
-
-################
-## BUILD TABLE
-################
-Site <- c("1", "2", "3")
-LengthModel <- c("", "", "")
-LengthEarth <- c("", "", "")
-Slope <- c("", "", "")
-Slopedivided <- c("", "", "")
-Slopepercent <- c("", "", "")
-LS <- c("", "", "")
-
-sitelength <- data.frame(Site, LengthModel, LengthEarth, Slope, Slopedivided, Slopepercent, LS)
-colnames(sitelength) = c("Site", "Length on Model (in; step 3a)", "Length on Earth (ft; step 3b)", "Slope (degrees; step 3c)", "Slope / 2 (degrees; step 3d", "Slope (%; step 3e)", "LS (step 3f)")
-
-col.num = 7
-row.num = 4 #including header
-
-################
-## SET AS HUXTABLE TYPE
-################
-sitelength_ht <- as_hux(sitelength)
-
-################
-## SET FORMATTING
-################
-#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
-
-tab1.1 = sitelength_ht %>% 
-      set_all_padding(4) %>% 
-      set_outer_padding(0) %>% 
-      set_number_format(0) %>% #this tells it how many decimals to print after any numbers
-      set_bold(row = 1, col = everywhere) %>% #make header row bold
-      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
-      set_width(0.9) %>% #; 1 == full width
-      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
-      #set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
-      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
-      #set_col_width(c(0.3, 0.6)) %>%
-      set_latex_float(value = "h!") %>%
-      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
-      #set_bottom_padding(row = 2:3, col= 1:2, 60) %>%
-      #set_top_padding(row = 2:3, col = 1:2, 60) %>%
-      #set_row_height(c(0.02, 0.2, 0.2)) %>%
-      set_all_borders(brdr(1, "solid", "black"))
-      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
-
-tab1.1
-```
-
-{{< pagebreak >}}
-
-![Extended LS Factor Table. Use values from steps 3b and 3d.](extended-ls-factor-table.png){#fig-ls}
-
-## INVESTIGATION D: Modifying Soil Loss
-
-The tolerable soil loss for most soils in Minnesota is approximately 3 to 5 tons per acre per year. Which area(s) from Table 1 in Investigation A exceed T? Circle two.
-
-**Site 1**                                              **Site 2**                                               **Site 3**
-
-Modify C and P to reduce erosion below T for the areas you circled. Fill out the tables below.
-
-Keep in mind that the landowner wants to maximize their income from the land while implementing conservation practices. Converting a field to woodland significantly reduces income and requires ten to twenty years' investment before realizing any return. Consequently, converting a field to woodland is the least desirable option and should be used only if no other combination to reduce A to below T can be found.
-
-Fill out the table with your new management strategy.
-
-```{r, echo = FALSE, message = FALSE, warning = FALSE}
-library(huxtable)
-library(dplyr)
-
-################
-## BUILD TABLE
-################
-Site <- c("1", "2", "3")
-C <- c("", "", "")
-P <- c("", "", "")
-
-sitecp <- data.frame(Site, C, P)
-colnames(sitecp) = c("Site", "C", "P")
+approximatepHnitrate <- data.frame(ApproxpH, Approxnitrateppm, Approxnitratelbsac)
+colnames(approximatepHnitrate) = c("Approximate Soil pH", "Approximate Soil Nitrate (ppm)", "Approximate Soil Nitrate (lbs/acre)")
 
 col.num = 3
-row.num = 4 #including header
+row.num = 2 #including header
 
 ################
 ## SET AS HUXTABLE TYPE
 ################
-sitecp_ht <- as_hux(sitecp)
+approximatepHnitrate_ht <- as_hux(approximatepHnitrate)
 
 ################
 ## SET FORMATTING
 ################
 #NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
 
-tab1.1 = sitecp_ht %>% 
+tab1.1 = approximatepHnitrate_ht %>% 
       set_all_padding(4) %>% 
       set_outer_padding(0) %>% 
       set_number_format(0) %>% #this tells it how many decimals to print after any numbers
@@ -314,67 +167,11 @@ tab1.1 = sitecp_ht %>%
       set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
       set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
       #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
-      set_col_width(c(0.2, 0.4, 0.4)) %>%
-      set_latex_float(value = "h!") %>%
-      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
-      set_bottom_padding(row = 2:4, col= 1:3, 20) %>%
-      set_top_padding(row = 2:4, col = 1:3, 20) %>%
-      #set_row_height(c(0.02, 0.2, 0.2)) %>%
-      set_all_borders(brdr(1, "solid", "black"))
-      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
-
-tab1.1
-```
-
-Show new calculations in the table below.
-
-```{r, echo = FALSE, message = FALSE, warning = FALSE}
-library(huxtable)
-library(dplyr)
-
-################
-## BUILD TABLE
-################
-Site <- c("1", "2", "3")
-R <- c("", "", "")
-K <- c("", "", "")
-LS <- c("", "", "")
-C <- c("", "", "")
-P <- c("", "", "")
-NewA <- c("", "", "")
-NewTotal <- c("", "", "")
-
-uslenew <- data.frame(Site, R, K, LS, C, P, A, Total)
-colnames(uslenew) = c("", "R", "K", "LS", "C", "P", "New A", "T")
-
-col.num = 8
-row.num = 4 #including header
-
-################
-## SET AS HUXTABLE TYPE
-################
-uslenew_ht <- as_hux(uslenew)
-
-################
-## SET FORMATTING
-################
-#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
-
-tab1.1 = uslenew_ht %>% 
-      set_all_padding(4) %>% 
-      set_outer_padding(0) %>% 
-      set_number_format(0) %>% #this tells it how many decimals to print after any numbers
-      set_bold(row = 1, col = everywhere) %>% #make header row bold
-      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
-      set_width(0.9) %>% #; 1 == full width
-      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
-      #set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
-      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
       #set_col_width(c(0.3, 0.6)) %>%
       set_latex_float(value = "h!") %>%
       #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
-      #set_bottom_padding(row = 2:3, col= 1:2, 60) %>%
-      #set_top_padding(row = 2:3, col = 1:2, 60) %>%
+      set_bottom_padding(row = 2, col= 1:3, 40) %>%
+      set_top_padding(row = 2, col = 1:3, 40) %>%
       #set_row_height(c(0.02, 0.2, 0.2)) %>%
       set_all_borders(brdr(1, "solid", "black"))
       #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
@@ -384,7 +181,9 @@ tab1.1
 
 {{< pagebreak >}}
 
-Crop management factor, **C**.
+## INVESTIGATION C: Soil pH and Nutrient Availability
+
+Recall that soil pH has a profound impact on plant uptake of nutrients. Soils which are too acidic and too basic will result in difficulty accessing certain nutrients for plants. Use the nutrient availability diagram to identify ideal pH ranges for each plant nutrient.
 
 ```{r, echo = FALSE, message = FALSE, warning = FALSE}
 library(huxtable)
@@ -393,29 +192,96 @@ library(dplyr)
 ################
 ## BUILD TABLE
 ################
-C <- c("1.0", "0.55", "0.40", "0.30", "0.20", "0.08", "0.04", "0.006", "0.005")
-Management <- c("No crop; moldboard plow", "Continuous corn; moldboard plow", "Corn-soybean rotation", "Continuous corn; conservation tillage", "Corn-oats rotation", "Corn-oats-pasture rotation", "Continuous corn; no till", "Pasture", "Woodland")
+Nutrient <- c("N", "P", "K", "S", "Fe", "Ca")
+pHRangeMost <- c("", "", "", "", "", "")
+pHRangeLeast <- c("", "", "", "", "", "")
 
-cmanagement <- data.frame(C, Management)
-colnames(cmanagement) = c("C", "Management")
+phrangemostleast <- data.frame(Nutrient, pHRangeMost, pHRangeLeast)
+colnames(phrangemostleast) = c("Nutrient", "pH Range Most Available", "pH Range Least Available")
+
+col.num = 3
+row.num = 7 #including header
+
+################
+## SET AS HUXTABLE TYPE
+################
+phrangemostleast_ht <- as_hux(phrangemostleast)
+
+################
+## SET FORMATTING
+################
+#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
+
+tab1.1 = phrangemostleast_ht %>% 
+      set_all_padding(4) %>% 
+      set_outer_padding(0) %>% 
+      set_number_format(0) %>% #this tells it how many decimals to print after any numbers
+      set_bold(row = 1, col = everywhere) %>% #make header row bold
+      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
+      set_width(0.9) %>% #; 1 == full width
+      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
+      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
+      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
+      #set_col_width(c(0.3, 0.6)) %>%
+      set_latex_float(value = "h!") %>%
+      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
+      set_bottom_padding(row = 2:7, col= 1:3, 20) %>%
+      set_top_padding(row = 2:7, col = 1:3, 20) %>%
+      #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_all_borders(brdr(1, "solid", "black"))
+      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
+
+tab1.1
+```
+
+What are your thoughts on potential issues or nonissues with plant growth in your soil after measuring your soil's pH?
+
+$$\\[0.25in]$$
+
+Using your soil's nitrate result from investigation B, what is a plant you could grow without needing to add any more nitrogen? Use the table on the next page.
+
+$$\\[0.25in]$$
+
+![Nitrogen Requirements of Vegetables](nitrogen-requirements-veg.png){#fig-nitrogen}
+
+{{< pagebreak >}}
+
+## INVESTIGATION D: Observation of Plant Nutrient Deficiencies
+
+Nutrient deficiencies in plants can sometimes have complex causes and symptoms, and can also be related to drought and other types of stress. Just having a sufficient total amount of an element in the soil does not always eliminate deficiencies because plant nutrient uptake is dependent on a wide range of factors including nutrient form, mobility, and soil properties such as pH, mineralogy, and organic matter. Nutrient deficiencies can be outwardly manifested in different ways in different plant species, and the symptoms of some nutrient deficiencies can mimic other forms of stress. However, experts with enough experience can diagnose nutrient deficiencies in the field. In this investigation, you will examine the outward effect of N, P and K deficiencies in corn. Note that symptoms in other plant species may look similar or may vary, depending on biology and growth conditions.
+
+Observe and read through examples of nutrient deficiencies in corn. Then, look at the unknown corn plants with nutrient deficiencies and determine which particular nutrient is most likely deficient in each case.
+
+```{r, echo = FALSE, message = FALSE, warning = FALSE}
+library(huxtable)
+library(dplyr)
+
+################
+## BUILD TABLE
+################
+UnknownPlant <- c("1", "2", "3")
+SuspectedDeficiency <- c("", "", "")
+
+plantdeficiency <- data.frame(UnknownPlant, SuspectedDeficiency)
+colnames(plantdeficiency) = c("Unknown Plant", "Suspected Nutrient Deficiency")
 
 col.num = 2
-row.num = 10 #including header
+row.num = 4 #including header
 
 ################
 ## SET AS HUXTABLE TYPE
 ################
-cmanagement_ht <- as_hux(cmanagement)
+plantdeficiency_ht <- as_hux(plantdeficiency)
 
 ################
 ## SET FORMATTING
 ################
 #NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
 
-tab1.1 = cmanagement_ht %>% 
+tab1.1 = plantdeficiency_ht %>% 
       set_all_padding(4) %>% 
       set_outer_padding(0) %>% 
-      set_number_format(3) %>% #this tells it how many decimals to print after any numbers
+      set_number_format(0) %>% #this tells it how many decimals to print after any numbers
       set_bold(row = 1, col = everywhere) %>% #make header row bold
       #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
       set_width(0.9) %>% #; 1 == full width
@@ -425,8 +291,8 @@ tab1.1 = cmanagement_ht %>%
       #set_col_width(c(0.3, 0.6)) %>%
       set_latex_float(value = "h!") %>%
       #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
-      #set_bottom_padding(row = 2:3, col= 1:2, 60) %>%
-      #set_top_padding(row = 2:3, col = 1:2, 60) %>%
+      set_bottom_padding(row = 2:4, col= 1:2, 40) %>%
+      set_top_padding(row = 2:4, col = 1:2, 40) %>%
       #set_row_height(c(0.02, 0.2, 0.2)) %>%
       set_all_borders(brdr(1, "solid", "black"))
       #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
@@ -434,7 +300,15 @@ tab1.1 = cmanagement_ht %>%
 tab1.1
 ```
 
-Erosion control practice factor, ratio of soil loss compared to farming up and down the slope, **P**.
+{{< pagebreak >}}
+
+## INVESTIGATION E: Common Fertilizer Materials
+
+**Inorganic Fertilizers**
+
+Plant roots absorb the majority of their nutrients from the soil solution as simple, inorganic ions (charged atoms or molecules). Larger molecules can also be absorbed, but their rate of absorption is slow. Most inorganic fertilizers dissolve readily in water and are immediately available to plants for uptake. When used according to recommendations, these types of fertilizers efficiently supply the required nutrients for plant growth and are safe for the environment. However, excessive rates can injure plant roots due to high salts and potentially lead to environmental degradation.
+
+Review the inorganic fertilizers and complete the following table.
 
 ```{r, echo = FALSE, message = FALSE, warning = FALSE}
 library(huxtable)
@@ -443,29 +317,26 @@ library(dplyr)
 ################
 ## BUILD TABLE
 ################
-Slope <- c("1.1-2.0", "2.1-7.0", "7.1-12.0", "12.1-18.0", "18.1-24.0")
-NoPractice <- c("1.0", "1.0", "1.0", "1.0", "1.0")
-Contouring <- c("0.60", "0.50", "0.60", "0.80", "0.90")
-Alternatesmallgrains <- c("0.45", "0.40", "0.45", "0.60", "0.70")
-Alternategrass <- c("0.30", "0.25", "0.30", "0.40", "0.45")
+NameofInorganic <- c("Ammonium nitrate", "Urea", "Triple super phosphate", "Monoammonium phosphate", "Diammonium phosphate", "Potassium chloride")
+Analysis <- c("", "", "", "", "", "")
 
-slopepractice <- data.frame(Slope, NoPractice, Contouring, Alternatesmallgrains, Alternategrass)
-colnames(slopepractice) = c("Slope %", "No Practice", "Contouring Alone", "Contouring plus alternate strips with small grains", "Contouring plus alternate strips with grass")
+inorganicanalysis <- data.frame(NameofInorganic, Analysis)
+colnames(inorganicanalysis) = c("Name of Inorganic Fertilizer", "Analysis (Grade)")
 
-col.num = 5
-row.num = 6 #including header
+col.num = 2
+row.num = 7 #including header
 
 ################
 ## SET AS HUXTABLE TYPE
 ################
-slopepractice_ht <- as_hux(slopepractice)
+inorganicanalysis_ht <- as_hux(inorganicanalysis)
 
 ################
 ## SET FORMATTING
 ################
 #NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
 
-tab1.1 = slopepractice_ht %>% 
+tab1.1 = inorganicanalysis_ht %>% 
       set_all_padding(4) %>% 
       set_outer_padding(0) %>% 
       set_number_format(1) %>% #this tells it how many decimals to print after any numbers
@@ -481,6 +352,169 @@ tab1.1 = slopepractice_ht %>%
       #set_bottom_padding(row = 2:3, col= 1:2, 60) %>%
       #set_top_padding(row = 2:3, col = 1:2, 60) %>%
       #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_all_borders(brdr(1, "solid", "black"))
+      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
+
+tab1.1
+```
+
+{{< pagebreak >}}
+
+**Organic Fertilizers**
+
+Organic fertilizers are comprised of a diverse mixture of organic molecules and usually contain more complex chemical substances that take time to be broken down into forms usable by plants. These are usually considered slow-release type fertilizers, compared to the quick-release characteristics of most inorganic fertilizers. It is important to apply these organic fertilizers well before periods of rapid plant growth. Organic fertilizers usually have a low salt index, so larger amounts can be applied at one time without causing injury to plant roots. However, even organic fertilizers applied at excessive rates can cause environmental degradation due to nitrate leaching or runoff of soluble organic compounds. The cost of organic fertilizers on a per-pound of nutrient basis is usually higher than quick-release inorganic fertilizers. Manure, compost, and many other materials used as organic fertilizers add considerable quantities of organic matter to the soil. The beneficial effects of organic matter on soil structure can have a greater effect on plant growth than the fertilizer value of some of these organic materials. Most organic fertilizers also provide a variety of macronutrients (besides NPK) as well as many micronutrients.
+
+```{r, echo = FALSE, message = FALSE, warning = FALSE}
+library(huxtable)
+library(dplyr)
+
+################
+## BUILD TABLE
+################
+NameofOrganic <- c("Dairy cattle manure", "Sheep Manure", "Poultry manure", "Seaweed", "Fish meal", "Sewage sludge", "Bone meal", "Milorganite")
+Analysis <- c("2-0.5-1.9", "2-1-2.5", "4-3.2-1.9", "0.2-0.1-0.6", "10.4-5.9-0", "2-3-0", "1-12-0", "6-3-0")
+
+organicanalysis <- data.frame(NameofOrganic, Analysis)
+colnames(organicanalysis) = c("Name of Organic Fertilizer", "Typical Analysis (Grade)- can be variable!")
+
+col.num = 2
+row.num = 9 #including header
+
+################
+## SET AS HUXTABLE TYPE
+################
+organicanalysis_ht <- as_hux(organicanalysis)
+
+################
+## SET FORMATTING
+################
+#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
+
+tab1.1 = organicanalysis_ht %>% 
+      set_all_padding(4) %>% 
+      set_outer_padding(0) %>% 
+      set_number_format(0) %>% #this tells it how many decimals to print after any numbers
+      set_bold(row = 1, col = everywhere) %>% #make header row bold
+      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
+      set_width(0.9) %>% #; 1 == full width
+      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
+      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
+      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
+      #set_col_width(c(0.3, 0.6)) %>%
+      set_latex_float(value = "h!") %>%
+      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
+      #set_bottom_padding(row = 2:3, col= 1:2, 60) %>%
+      #set_top_padding(row = 2:3, col = 1:2, 60) %>%
+      #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_all_borders(brdr(1, "solid", "black"))
+      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
+
+tab1.1
+```
+
+Complete the table below. For each situation described, decide which form of fertilizer would be preferred, inorganic or organic. Make an X in the appropriate box.
+
+```{r, echo = FALSE, message = FALSE, warning = FALSE}
+library(huxtable)
+library(dplyr)
+
+################
+## BUILD TABLE
+################
+Situation <- c("Need to make nutrients quickly available to plants ", "Desire to minimize fertilizer cost", "Concerned about increasing the salt content in the soil", "Need to improve soil structure", "Minimize nitrate leaching into groundwater", "Want to provide only one or two nutrients per application")
+PreferredInorganic <- c("", "", "", "", "", "")
+PreferredOrganic <- c("", "", "", "", "", "")
+
+situationpreferred <- data.frame(Situation, PreferredInorganic, PreferredOrganic)
+colnames(situationpreferred) = c("Situation", "Preferred form: Inorganic", "Preferred form: Organic")
+
+col.num = 3
+row.num = 7 #including header
+
+################
+## SET AS HUXTABLE TYPE
+################
+situationpreferred_ht <- as_hux(situationpreferred)
+
+################
+## SET FORMATTING
+################
+#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
+
+tab1.1 = situationpreferred_ht %>% 
+      set_all_padding(4) %>% 
+      set_outer_padding(0) %>% 
+      set_number_format(0) %>% #this tells it how many decimals to print after any numbers
+      set_bold(row = 1, col = everywhere) %>% #make header row bold
+      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
+      set_width(0.9) %>% #; 1 == full width
+      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
+      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
+      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
+      #set_col_width(c(0.3, 0.6)) %>%
+      set_latex_float(value = "h!") %>%
+      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
+      #set_bottom_padding(row = 2:3, col= 1:2, 60) %>%
+      #set_top_padding(row = 2:3, col = 1:2, 60) %>%
+      #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_all_borders(brdr(1, "solid", "black"))
+      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
+
+tab1.1
+```
+
+{{< pagebreak >}}
+
+## INVESTIGATION F: Reading and Using a Soil Test Report
+
+Soil testing is a useful nutrient management tool. If used in a predictive mode, a soil test can reduce the environmental risks from the addition of nutrients to the soil while optimizing plant growth. There are two soil test reports from the soil we observed in the field on campus last week on the bench. One has soil test results and recommendations for a lawn and garden, while the other report is for future farm and field planting. Fill in the following table of each soil test. Note that recommendations are in P2O5 and K2O, so there is no need to convert. Use the farm and field report to make a recommendation for planting corn or grain using row/drill fertilizer application.
+
+```{r, echo = FALSE, message = FALSE, warning = FALSE}
+library(huxtable)
+library(dplyr)
+
+################
+## BUILD TABLE
+################
+Question <- c("What is the pH of the soil?", "What is the estimated soil texture?", "Was the soil test for P Bray or Olsen?", "Why was that particular method chosen? (see lecture 4-3)", "What is the K soil test result? (ppm)", "What is the nitrogen (N) recommendation?", "What is the phosphate (P) recommendation?", "What is the potash (K) recommendation?")
+LawnGarden <- c("", "", "", "", "", "lb N/1000 sq ft", "lb P$_{2}$O$_{5}$/1000 sq ft", "lb K$_{2}$O/1000 sq ft")
+FarmField <- c("", "", "", "", "", "lb N/acre", "lb P$_{2}$O$_{5}$/acre", "lb K$_{2}$O/acre")
+
+lawnfarm <- data.frame(Question, LawnGarden, FarmField)
+colnames(lawnfarm) = c("Question", "Lawn & Garden Report", "Farm & Field Report")
+
+col.num = 3
+row.num = 9 #including header
+
+################
+## SET AS HUXTABLE TYPE
+################
+lawnfarm_ht <- as_hux(lawnfarm)
+
+################
+## SET FORMATTING
+################
+#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
+
+tab1.1 = lawnfarm_ht %>% 
+      set_all_padding(4) %>% 
+      set_outer_padding(0) %>% 
+      set_number_format(0) %>% #this tells it how many decimals to print after any numbers
+      set_bold(row = 1, col = everywhere) %>% #make header row bold
+      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
+      set_width(0.9) %>% #; 1 == full width
+      set_align(row = 1:6, col = 1:col.num, value = 'center') %>%
+      set_align(row = 7:9, col = 1, value = 'center') %>%
+      set_align(row = 7:9, col = 2:3, value = 'right') %>%
+      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
+      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
+      #set_col_width(c(0.3, 0.6)) %>%
+      set_latex_float(value = "h!") %>%
+      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
+      #set_bottom_padding(row = 2:3, col= 1:2, 60) %>%
+      #set_top_padding(row = 2:3, col = 1:2, 60) %>%
+      #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_escape_contents(row = 8:9, col = 2:3, value = FALSE) %>% #allow LaTeX subscripts in these cells
       set_all_borders(brdr(1, "solid", "black"))
       #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
 

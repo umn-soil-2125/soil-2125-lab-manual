@@ -3,32 +3,32 @@
 ::: callout-note
 ## Objectives
 
--   Understand the dynamics of the nitrogen cycle.
--   Understand the effect of biological activity and soil organic matter on aggregate stability.
--   Understand concepts of redoximorphic features in soils.
--   Understand concepts in bioturbation.
--   Inoculate plates.
+- Understand the dynamics of the nitrogen cycle.
+- Understand the effect of biological activity and soil organic matter on aggregate stability.
+- Understand concepts of redoximorphic features in soils.
+- Understand concepts in bioturbation.
+- Inoculate plates.
 :::
 
 ::: callout-tip
 ## Key Words & Concepts
 
--   Leaching
--   Nitrification
--   Mineralization
--   Denitrification
--   Volatilization
--   Aggregates
--   Microbial Gums
--   Symbiotic Fixation
--   Redoximorphic
--   Well-drained
--   Depletions
--   Aerobic
--   Poorly-drained
--   Bioturbation
--   Anaerobic
--   Concentration
+- Leaching
+- Nitrification
+- Mineralization
+- Denitrification
+- Volatilization
+- Aggregates
+- Microbial Gums
+- Symbiotic Fixation
+- Redoximorphic
+- Well-drained
+- Depletions
+- Aerobic
+- Poorly-drained
+- Bioturbation
+- Anaerobic
+- Concentration
 :::
 
 {{< pagebreak >}}

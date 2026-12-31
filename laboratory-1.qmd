@@ -303,7 +303,7 @@ Here is a suggested method of practicing (Nic's method to the madness):
 8.  Lastly, try moving from the loam to the clay loam and finally the clay. You should feel a clay increase similar to the silt loam to silty clay loam to silty clay samples, but since these all have more sand, they should feel less smooth and more like a mixture of the particle size classes.
 :::
 
-**Note**: In the table below, check one box to choose between the characteristics (gritty, smooth, or gritty/smooth) that you feel for each texture class.
+**Note**: In the table on the next page, check one box to choose between the characteristics (gritty, smooth, or gritty/smooth) that you feel for each texture class.
 
 ```{r, echo = FALSE, message = FALSE, warning = FALSE}
 library(huxtable)
@@ -487,7 +487,7 @@ You know about soil *texture* (the proportion of sand, silt, and clay particles)
 
 In some cases, the soil is classified as having no structure (i.e. the individual grains are not cemented together in any natural way).
 
-Complete the charts below using lecture notes and the structural examples provided.
+Complete the charts on the next page using lecture notes and the structural examples provided.
 
 ```{r, echo = FALSE, message = FALSE, warning = FALSE}
 library(huxtable)

@@ -1,57 +1,28 @@
-# **Legal Land Descriptions and Soil Survey**
+# **Soil Classification**
 
 ::: callout-note
 ## Objectives
 
-- Understand components of a soil survey.
-- Use a legal land description to identify parcels of land.
+- Identify soil epipedons, subsurface diagnostic horizons.
+- Locate the 12 soil orders in the United States.
+- Break down a taxonomic soil name.
 :::
 
-::: callout-tip
-## Key Words & Concepts
+## INVESTIGATION A: Soil Classification
 
-- Township
-- Range
-- Principal meridian
-- Section
-- Soil mapping unit
-- Soil name
-- Geographic information systems
-:::
+**READ THESE INSTRUCTIONS COMPLETELY!**
+
+For all eight monoliths, determine the correct order of horizons from the choices given, epipedon, diagnostic subsurface horizon, and soil order/suborder. All monoliths are from Minnesota, except for the Cecil, which is from North Carolina. The most important take-aways are horizon nomenclatures and classifying a soil based on morphology. Characteristics are given to assist you with your classifications -- use your 1 page cheat sheet!
+
+**Note**: Mollic epipedons are darker than 3/3 (no matter what the hue) and must be at least 25cm (\~10 inches) thick. If the epipedon is not mollic, it must be ochric or histic. None of these soils have an umbric epipedon. Bw = cambic (except for Bw that have sand/loamy sand textures -- these are not considered as any diagnostic horizon for the purposes of classification); Bt = argillic; Bs, Bhs, Bhsm, etc. = spodic; Bo = oxic
 
 {{< pagebreak >}}
 
-## INVESTIGATION A: Legal Land Descriptions
+## SOIL 1: CROMWELL
 
-A legal description/land description is the method of locating and describing land in relation to the public land survey system. Land is broken down into areas called townships. Townships are approximately 6 square miles and are divided into 36 sections (each section being approximately 640 acres). Townships have two designators:
+HORIZON CHOICES: Bw1, A, Bw2, BA, 2C
 
-1.  A Township designator (T) that describes the distance and direction (north or south) from the Baseline, and
-2.  A Range designator (R) that describes the distance and direction (east or west) from the Principal Meridian.
-
-Townships highlighted (with numbers written in the center) in Figure 7 include:
-
-- T4N, R4W
-- T3N, R3E
-- T1S, R2E
-- T3S, R4W
-
-The number after the T (township) gives the number of townships N or S of the Baseline, while the number after the R (range) gives the number of townships E or W of the Principal Meridian.
-
-![Figure 7](fig-7-townships.png){#fig-township}
-
-Sections in each township are numbered consecutively beginning with number 1 in the northeast corner of the township and counting from right to left then left to right and so on, weaving back and forth through the sections of the township in a serpentine manner, and ending with number 36 in the southeast corner.
-
-Additionally, sections may be broken into any number of parcels or divisions. When you *write* a legal description, always start with the smallest division first and proceed in steps to the largest division. When you are attempting *read* a legal description to find a parcel of land, do the opposite: start with the largest division first, then proceed to the smallest, reversing the order in which the legal description is written.
-
-![Sections within a Township](sections-in-townships.png){#fig-sections}
-
-![One Section, Labeled](one-section.png){#fig-labeled}
-
-![Sections Compared to Their Township](township-and-section.png){#fig-both}
-
-![Labeling Areas Within a Section](labeling-sections.png){#fig-practice}
-
-Practice writing legal land descriptions by describing areas A through F in the table below the images. Make sure you include Township, Range, and Section designators shown by the X's on the maps above.
+NOTES: B.S. = 62%
 
 ```{r, echo = FALSE, message = FALSE, warning = FALSE}
 library(huxtable)
@@ -60,122 +31,31 @@ library(dplyr)
 ################
 ## BUILD TABLE
 ################
-Label <- c("A", "B", "C", "D", "E", "F")
-SubdivisionofSection <- c("", "", "", "", "", "")
-Section <- c("", "", "", "", "", "")
-Township <- c("", "", "", "", "", "")
-Range <- c("", "", "", "", "", "")
-Acres <- c("", "", "", "", "", "")
+Horizon <- c("", "", "", "", "")
+Texture <- c("Loam", "Loam", "Loam", "Loam", "Sand")
+Color <- c("7.5YR 2/2", "7.5YR 3/4", "7.5YR 4/4", "7.5YR 4/4", "7.5YR 5/4")
+Depth <- c("0-13 cm", "13-28 cm", "28-36 cm", "36-51 cm", "51+ cm")
 
-labelsubdivision <- data.frame(Label, SubdivisionofSection, Section, Township, Range, Acres)
-colnames(labelsubdivision) = c("Label", "Subdivision of Section", "Section", "Township", "Range", "Acres")
+cromwellhorizon <- data.frame(Horizon, Texture, Color, Depth)
+colnames(cromwellhorizon) = c("Horizon", "Texture", "Color", "Depth")
 
-col.num = 6
-row.num = 7 #including header
+col.num = 4
+row.num = 6 #including header
 
 ################
 ## SET AS HUXTABLE TYPE
 ################
-labelsubdivision_ht <- as_hux(labelsubdivision)
+cromwellhorizon_ht <- as_hux(cromwellhorizon)
 
 ################
 ## SET FORMATTING
 ################
 #NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
 
-tab1.1 = labelsubdivision_ht %>% 
+tab1.1 = cromwellhorizon_ht %>% 
       set_all_padding(4) %>% 
       set_outer_padding(0) %>% 
-      set_number_format(0) %>% #this tells it how many decimals to print after any numbers
-      set_bold(row = 1, col = everywhere) %>% #make header row bold
-      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
-      set_width(0.9) %>% #; 1 == full width
-      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
-      #set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
-      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
-      set_col_width(c(0.1, 0.3, 0.1, 0.15, 0.15, 0.1)) %>%
-      set_latex_float(value = "h!") %>%
-      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
-      #set_bottom_padding(row = 2:3, col= 1:2, 60) %>%
-      #set_top_padding(row = 2:3, col = 1:2, 60) %>%
-      #set_row_height(c(0.02, 0.2, 0.2)) %>%
-      set_all_borders(brdr(1, "solid", "black"))
-      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
-
-tab1.1
-```
-
-{{< pagebreak >}}
-
-## INVESTIGATION B: Using Web Soil Survey to Make Land-use Recommendations
-
-**HYPOTHETICAL SITUATION**: The College of Food, Agricultural, and Natural Resource Sciences has received funding to build a new research, learning, and outreach center. An alumnus of SOIL 2125 has offered a quarter section of land in Sibley County, Minnesota as a possible location of a new center. The legal land description is NE1/4 of Section 10, T113N, R29W, 5th Principal Meridian. The following questions need to be answered to assess this piece of property.
-
-1.  Go to Web Soil Survey: http://websoilsurvey.sc.egov.usda.gov/App/HomePage.htm
-2.  Click the green button to start WSS.
-3.  Under "Quick Navigation" in the menu bar on the left, click on PLSS (Section, Township, Range).
-4.  Enter the information for the property given in the first paragraph, above (i.e., Minnesota, 5th Principle Meridian, Section 10, Township 113N, Range 29W), and click "View".
-5.  WSS will take you directly to that section.
-6.  Define the AOI for the parcel. Remember, the property is only the NE ¼ of the section.
-7.  Once the AOI is defined, click on the "Soil Map" tab to view the Soil Map.
-8.  Check to ensure you have identified the right parcel by comparing it to the figures on the next page of this document.
-9.  Use information from properties and interpretations under the "Soil Data Explorer" tab to fill in the table below for each map unit. Navigate to each item then click "View Rating".
-
-#### Inventory of Soils in NE 1/4 of Section 10
-
-To assess the property, an inventory of soil map units was done. Now the usefulness of these soils for proposed construction and other uses and activities is needed. Double check you have the right location with this figure:
-
-![Soil Map](inventory-of-soil.png){#fig-inventory}
-
-{{< pagebreak >}}
-
-Use the properties and interpretations from each of the map units given in Web Soil Survey to fill in the following table. The following information shows you where to find that piece of information in Web Soil Survey menus:
-
-**Suborder**: \>Suitability & Limitations for Use \>Land Classification \>Soil Taxonomy Classification
-
-**Small Commercial Buildings**: \>Suitability & Limitations for Use \>Building Site Development \>Small Commercial Building
-
-**Paths and Trails**: \>Suitability & Limitations for Use \>Recreational Development \>Paths and Trails
-
-**At-Grade Septic**: \>Suitability and Limitations for Use \>Sanitary Facilities \>Septic Tank Absorption Fields \>At-Grade (MN)
-
-**Farmland of Statewide Importance**: \>Suitability and Limitations for Use \>Land Classifications \>Farmland Classifications
-
-```{r, echo = FALSE, message = FALSE, warning = FALSE}
-library(huxtable)
-library(dplyr)
-
-################
-## BUILD TABLE
-################
-Symbol <- c("86", "102B", "386", "L83A", "L84A", "L85A", "L107A", "L163A")
-SoilOrder <- c("Canisteo clay loam", "Clarion loam", "Okoboji mucky silty clay loam", "Webster clay loam", "Glencoe clay loam", "Nicollet clay loam", "Canisteo- Glencoe complex, depressions", "Okoboji silty clay loam, depressions")
-Suborder <- c("", "", "", "", "", "", "", "")
-SmallCommercialBuildings <- c("", "", "", "", "", "", "", "")
-PathsandTrails <- c("", "", "", "", "", "", "", "")
-AtgradeSeptic <- c("", "", "", "", "", "", "", "")
-FarmlandofStatewideImportance <- c("", "", "", "", "", "", "", "")
-
-symbolsoilorder <- data.frame(Symbol, SoilOrder, Suborder, SmallCommercialBuildings, PathsandTrails, AtgradeSeptic, FarmlandofStatewideImportance)
-colnames(symbolsoilorder) = c("Symbol", "Soil Order", "Suborder", "Small Commerical Buildings", "Paths and Trails", "At-Grade Septic", "Farmland of Statewide Importance")
-
-col.num = 7
-row.num = 9 #including header
-
-################
-## SET AS HUXTABLE TYPE
-################
-symbolsoilorder_ht <- as_hux(symbolsoilorder)
-
-################
-## SET FORMATTING
-################
-#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
-
-tab1.1 = symbolsoilorder_ht %>% 
-      set_all_padding(4) %>% 
-      set_outer_padding(0) %>% 
-      set_number_format(0) %>% #this tells it how many decimals to print after any numbers
+      #set_number_format(0) %>% #this tells it how many decimals to print after any numbers
       set_bold(row = 1, col = everywhere) %>% #make header row bold
       #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
       set_width(0.9) %>% #; 1 == full width
@@ -185,8 +65,8 @@ tab1.1 = symbolsoilorder_ht %>%
       #set_col_width(c(0.3, 0.6)) %>%
       set_latex_float(value = "h!") %>%
       #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
-      set_bottom_padding(row = 2:9, col= 1:7, 20) %>%
-      set_top_padding(row = 2:9, col = 1:7, 20) %>%
+      set_bottom_padding(row = 1:6, col= 1:4, 12) %>%
+      set_top_padding(row = 1:6, col = 1:4, 12) %>%
       #set_row_height(c(0.02, 0.2, 0.2)) %>%
       set_all_borders(brdr(1, "solid", "black"))
       #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
@@ -194,9 +74,27 @@ tab1.1 = symbolsoilorder_ht %>%
 tab1.1
 ```
 
-The College would like to construct the facilities listed in the table below. Indicate in the table on what soil map unit(s) in this piece of land you would locate each. Include the symbol and soil series for each unit as listed in the previous table. Ignore existing building locations in your choices as the College wishes to make the best possible land-use choices in each case, regardless of current development.
+Epipedon:                                                                     Explain:
 
-Make suitability determinations based on the Soil Survey data alone.
+$$\\[0.5in]$$
+
+Diagnostic Subsurface:                                              Explain:
+
+$$\\[0.5in]$$
+
+Soil Order:                                                                    Explain:
+
+$$\\[0.5in]$$
+
+Soil Suborder:                                                              Explain:
+
+{{< pagebreak >}}
+
+## SOIL 2: WEBSTER
+
+HORIZON CHOICES: Cg, Ap, AC, A2, A1
+
+NOTES: BS = 68%
 
 ```{r, echo = FALSE, message = FALSE, warning = FALSE}
 library(huxtable)
@@ -205,11 +103,515 @@ library(dplyr)
 ################
 ## BUILD TABLE
 ################
-Facility <- c("Plant, Animal, and Environmental Science Building (small commercial)", "Septic system for whole unit (At-Grade Septic)", "Restored wetland (Aquic Suborders and/or Histosols", "Permanent soil pit displaying Farmland of Statewide Importance", "Nature and bike trail (Paths and Trails)")
-Mostsuitable <- c("", "", "", "", "")
+Horizon <- c("", "", "", "", "")
+Texture <- c("Silty Clay Loam", "Silty Clay Loam", "Clay Loam", "Clay Loam", "Clay Loam")
+Color <- c("10YR 2/1", "10YR 2/1", "10YR 3/2", "5Y 4/1", "5Y 6/2")
+Depth <- c("0-15 cm", "15-40 cm", "40-69 cm", "69-89 cm", "89+ cm")
 
-facilitysuitable <- data.frame(Facility, Mostsuitable)
-colnames(facilitysuitable) = c("Facility", "Most suitable soil map unit(s) and soil series names")
+websterhorizon <- data.frame(Horizon, Texture, Color, Depth)
+colnames(websterhorizon) = c("Horizon", "Texture", "Color", "Depth")
+
+col.num = 4
+row.num = 6 #including header
+
+################
+## SET AS HUXTABLE TYPE
+################
+websterhorizon_ht <- as_hux(websterhorizon)
+
+################
+## SET FORMATTING
+################
+#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
+
+tab1.1 = websterhorizon_ht %>% 
+      set_all_padding(4) %>% 
+      set_outer_padding(0) %>% 
+      #set_number_format(0) %>% #this tells it how many decimals to print after any numbers
+      set_bold(row = 1, col = everywhere) %>% #make header row bold
+      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
+      set_width(0.9) %>% #; 1 == full width
+      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
+      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
+      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
+      #set_col_width(c(0.3, 0.6)) %>%
+      set_latex_float(value = "h!") %>%
+      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
+      set_bottom_padding(row = 1:6, col= 1:4, 12) %>%
+      set_top_padding(row = 1:6, col = 1:4, 12) %>%
+      #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_all_borders(brdr(1, "solid", "black"))
+      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
+
+tab1.1
+```
+
+Epipedon:                                                                     Explain:
+
+$$\\[0.5in]$$
+
+Diagnostic Subsurface:                                              Explain:
+
+$$\\[0.5in]$$
+
+Soil Order:                                                                    Explain:
+
+$$\\[0.5in]$$
+
+Soil Suborder:                                                              Explain:
+
+{{< pagebreak >}}
+
+## SOIL 3: RIFLE
+
+HORIZON CHOICES: Oa, Oe2, Oe1, Oe3, 2C
+
+```{r, echo = FALSE, message = FALSE, warning = FALSE}
+library(huxtable)
+library(dplyr)
+
+################
+## BUILD TABLE
+################
+Horizon <- c("", "", "", "", "")
+Texture <- c("Mucky-peat", "Mucky-peat", "Mucky-peat", "Muck", "Loam")
+Color <- c("5YR 2/2", "5YR 2/2", "5YR 2/2", "5YR 2/1", "2.5Y 5/1")
+Depth <- c("0-20 cm", "20-51 cm", "51-63 cm", "63-94 cm", "94+ cm")
+
+riflehorizon <- data.frame(Horizon, Texture, Color, Depth)
+colnames(riflehorizon) = c("Horizon", "Texture", "Color", "Depth")
+
+col.num = 4
+row.num = 6 #including header
+
+################
+## SET AS HUXTABLE TYPE
+################
+riflehorizon_ht <- as_hux(riflehorizon)
+
+################
+## SET FORMATTING
+################
+#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
+
+tab1.1 = riflehorizon_ht %>% 
+      set_all_padding(4) %>% 
+      set_outer_padding(0) %>% 
+      #set_number_format(0) %>% #this tells it how many decimals to print after any numbers
+      set_bold(row = 1, col = everywhere) %>% #make header row bold
+      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
+      set_width(0.9) %>% #; 1 == full width
+      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
+      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
+      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
+      #set_col_width(c(0.3, 0.6)) %>%
+      set_latex_float(value = "h!") %>%
+      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
+      set_bottom_padding(row = 1:6, col= 1:4, 12) %>%
+      set_top_padding(row = 1:6, col = 1:4, 12) %>%
+      #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_all_borders(brdr(1, "solid", "black"))
+      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
+
+tab1.1
+```
+
+Epipedon:                                                                     Explain:
+
+$$\\[0.5in]$$
+
+Diagnostic Subsurface:                                              Explain:
+
+$$\\[0.5in]$$
+
+Soil Order:                                                                    Explain:
+
+$$\\[0.5in]$$
+
+Soil Suborder:                                                              Explain:
+
+{{< pagebreak >}}
+
+## SOIL 4: FARGO
+
+HORIZON CHOICES: Cg, Bss, Bg1, Bg2, Bg3, Ap
+
+NOTES: BS = 100%; large cracks open during the dry season; all horizons \> 55% clay
+
+```{r, echo = FALSE, message = FALSE, warning = FALSE}
+library(huxtable)
+library(dplyr)
+
+################
+## BUILD TABLE
+################
+Horizon <- c("", "", "", "", "", "")
+Texture <- c("Silty Clay", "Silty Clay", "Clay", "Clay", "Clay", "Clay")
+Color <- c("10YR 3.1", "10YR 4/2", "2.5Y 3/1", "5Y 5/2", "2.5Y 5/2", "5Y 6/3")
+Depth <- c("0-23 cm", "23-41 cm", "41-53 cm", "53-66 cm", "66-86 cm", "86+ cm")
+
+fargohorizon <- data.frame(Horizon, Texture, Color, Depth)
+colnames(fargohorizon) = c("Horizon", "Texture", "Color", "Depth")
+
+col.num = 4
+row.num = 7 #including header
+
+################
+## SET AS HUXTABLE TYPE
+################
+fargohorizon_ht <- as_hux(fargohorizon)
+
+################
+## SET FORMATTING
+################
+#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
+
+tab1.1 = fargohorizon_ht %>% 
+      set_all_padding(4) %>% 
+      set_outer_padding(0) %>% 
+      #set_number_format(0) %>% #this tells it how many decimals to print after any numbers
+      set_bold(row = 1, col = everywhere) %>% #make header row bold
+      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
+      set_width(0.9) %>% #; 1 == full width
+      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
+      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
+      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
+      #set_col_width(c(0.3, 0.6)) %>%
+      set_latex_float(value = "h!") %>%
+      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
+      set_bottom_padding(row = 1:7, col= 1:4, 12) %>%
+      set_top_padding(row = 1:7, col = 1:4, 12) %>%
+      #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_all_borders(brdr(1, "solid", "black"))
+      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
+
+tab1.1
+```
+
+Epipedon:                                                                     Explain:
+
+$$\\[0.5in]$$
+
+Diagnostic Subsurface:                                              Explain:
+
+$$\\[0.5in]$$
+
+Soil Order:                                                                    Explain:
+
+$$\\[0.5in]$$
+
+Soil Suborder:                                                              Explain:
+
+{{< pagebreak >}}
+
+## SOIL 5: KALKASKA
+
+HORIZON CHOICES: BC, A, E, Bhs, C, Bs
+
+NOTES: BS = 42%
+
+```{r, echo = FALSE, message = FALSE, warning = FALSE}
+library(huxtable)
+library(dplyr)
+
+################
+## BUILD TABLE
+################
+Horizon <- c("", "", "", "", "", "")
+Texture <- c("Loamy Sand", "Loamy Sand", "Loamy Sand", "Loamy Sand", "Sand", "Sand")
+Color <- c("7.5YR 2.5/1", "7.5YR 6/1", "7.5YR 4/4", "5YR 3/3", "10YR 5/6", "10YR 6/4")
+Depth <- c("0-5 cm", "5-27 cm", "27-41 cm", "41-54 cm", "54-80 cm", "80+ cm")
+
+kalkaskahorizon <- data.frame(Horizon, Texture, Color, Depth)
+colnames(kalkaskahorizon) = c("Horizon", "Texture", "Color", "Depth")
+
+col.num = 4
+row.num = 7 #including header
+
+################
+## SET AS HUXTABLE TYPE
+################
+kalkaskahorizon_ht <- as_hux(kalkaskahorizon)
+
+################
+## SET FORMATTING
+################
+#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
+
+tab1.1 = kalkaskahorizon_ht %>% 
+      set_all_padding(4) %>% 
+      set_outer_padding(0) %>% 
+      #set_number_format(0) %>% #this tells it how many decimals to print after any numbers
+      set_bold(row = 1, col = everywhere) %>% #make header row bold
+      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
+      set_width(0.9) %>% #; 1 == full width
+      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
+      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
+      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
+      #set_col_width(c(0.3, 0.6)) %>%
+      set_latex_float(value = "h!") %>%
+      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
+      set_bottom_padding(row = 1:7, col= 1:4, 12) %>%
+      set_top_padding(row = 1:7, col = 1:4, 12) %>%
+      #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_all_borders(brdr(1, "solid", "black"))
+      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
+
+tab1.1
+```
+
+Epipedon:                                                                     Explain:
+
+$$\\[0.5in]$$
+
+Diagnostic Subsurface:                                              Explain:
+
+$$\\[0.5in]$$
+
+Soil Order:                                                                    Explain:
+
+$$\\[0.5in]$$
+
+Soil Suborder:                                                              Explain:
+
+{{< pagebreak >}}
+
+## SOIL 6: ZIMMERMAN
+
+HORIZON CHOICES: Bw2, A, Bw1, C
+
+NOTES: BS = 41%
+
+```{r, echo = FALSE, message = FALSE, warning = FALSE}
+library(huxtable)
+library(dplyr)
+
+################
+## BUILD TABLE
+################
+Horizon <- c("", "", "", "")
+Texture <- c("Loamy Sand", "Loamy Sand", "Loamy Sand", "Loamy Sand")
+Color <- c("7.5YR 2.5/1", "7.5YR 6/1", "5YR 3/3", "10YR 6/4")
+Depth <- c("0-12.5 cm", "12.5-43 cm", "43-84 cm", "84+ cm")
+
+zimmermanhorizon <- data.frame(Horizon, Texture, Color, Depth)
+colnames(zimmermanhorizon) = c("Horizon", "Texture", "Color", "Depth")
+
+col.num = 4
+row.num = 5 #including header
+
+################
+## SET AS HUXTABLE TYPE
+################
+zimmermanhorizon_ht <- as_hux(zimmermanhorizon)
+
+################
+## SET FORMATTING
+################
+#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
+
+tab1.1 = zimmermanhorizon_ht %>% 
+      set_all_padding(4) %>% 
+      set_outer_padding(0) %>% 
+      #set_number_format(0) %>% #this tells it how many decimals to print after any numbers
+      set_bold(row = 1, col = everywhere) %>% #make header row bold
+      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
+      set_width(0.9) %>% #; 1 == full width
+      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
+      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
+      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
+      #set_col_width(c(0.3, 0.6)) %>%
+      set_latex_float(value = "h!") %>%
+      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
+      set_bottom_padding(row = 1:5, col= 1:4, 12) %>%
+      set_top_padding(row = 1:5, col = 1:4, 12) %>%
+      #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_all_borders(brdr(1, "solid", "black"))
+      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
+
+tab1.1
+```
+
+Epipedon:                                                                     Explain:
+
+$$\\[0.5in]$$
+
+Diagnostic Subsurface:                                              Explain:
+
+$$\\[0.5in]$$
+
+Soil Order:                                                                    Explain:
+
+$$\\[0.5in]$$
+
+Soil Suborder:                                                              Explain:
+
+{{< pagebreak >}}
+
+## SOIL 7: LESTER
+
+HORIZON CHOICES: EB, Bt2, C, Ap, Bt1
+
+NOTES: BS = 78%, Udic moisture regime
+
+```{r, echo = FALSE, message = FALSE, warning = FALSE}
+library(huxtable)
+library(dplyr)
+
+################
+## BUILD TABLE
+################
+Horizon <- c("", "", "", "", "")
+Texture <- c("Loam", "Loam", "Clay Loam", "Clay Loam", "Loam")
+Color <- c("10YR 3/2", "10YR 4/3", "10YR 4/4", "10YR 4/4", "10YR 5/4")
+Depth <- c("0-20 cm", "20-31 cm", "31-51 cm", "51-91 cm", "91+ cm")
+
+lesterhorizon <- data.frame(Horizon, Texture, Color, Depth)
+colnames(lesterhorizon) = c("Horizon", "Texture", "Color", "Depth")
+
+col.num = 4
+row.num = 6 #including header
+
+################
+## SET AS HUXTABLE TYPE
+################
+lesterhorizon_ht <- as_hux(lesterhorizon)
+
+################
+## SET FORMATTING
+################
+#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
+
+tab1.1 = lesterhorizon_ht %>% 
+      set_all_padding(4) %>% 
+      set_outer_padding(0) %>% 
+      #set_number_format(0) %>% #this tells it how many decimals to print after any numbers
+      set_bold(row = 1, col = everywhere) %>% #make header row bold
+      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
+      set_width(0.9) %>% #; 1 == full width
+      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
+      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
+      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
+      #set_col_width(c(0.3, 0.6)) %>%
+      set_latex_float(value = "h!") %>%
+      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
+      set_bottom_padding(row = 1:6, col= 1:4, 12) %>%
+      set_top_padding(row = 1:6, col = 1:4, 12) %>%
+      #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_all_borders(brdr(1, "solid", "black"))
+      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
+
+tab1.1
+```
+
+Epipedon:                                                                     Explain:
+
+$$\\[0.5in]$$
+
+Diagnostic Subsurface:                                              Explain:
+
+$$\\[0.5in]$$
+
+Soil Order:                                                                    Explain:
+
+$$\\[0.5in]$$
+
+Soil Suborder:                                                              Explain:
+
+$$\\[0.5in]$$
+
+{{< pagebreak >}}
+
+## SOIL 8: CECIL
+
+Note, the suborder for Cecil is not in course handouts - make a guess!
+
+HORIZON CHOICES: Bt2, A, Bt1, C
+
+NOTES: BS = 18%, Udic moisture regime
+
+```{r, echo = FALSE, message = FALSE, warning = FALSE}
+library(huxtable)
+library(dplyr)
+
+################
+## BUILD TABLE
+################
+Horizon <- c("", "", "", "")
+Texture <- c("Loam", "Clay", "Clay", "Clay Loam")
+Color <- c("10YR 4/4", "10YR 4/8", "10YR 4/8", "2.5YR 4/8")
+Depth <- c("0-15 cm", "15-41 cm", "41-76 cm", "76+ cm")
+
+cecilhorizon <- data.frame(Horizon, Texture, Color, Depth)
+colnames(cecilhorizon) = c("Horizon", "Texture", "Color", "Depth")
+
+col.num = 4
+row.num = 5 #including header
+
+################
+## SET AS HUXTABLE TYPE
+################
+cecilhorizon_ht <- as_hux(cecilhorizon)
+
+################
+## SET FORMATTING
+################
+#NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
+
+tab1.1 = cecilhorizon_ht %>% 
+      set_all_padding(4) %>% 
+      set_outer_padding(0) %>% 
+      #set_number_format(0) %>% #this tells it how many decimals to print after any numbers
+      set_bold(row = 1, col = everywhere) %>% #make header row bold
+      #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
+      set_width(0.9) %>% #; 1 == full width
+      set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
+      set_valign(row = 1:row.num, col = 1:col.num, value = 'middle') %>%
+      #set_number_format(2:3, 1, value = NA) %>% #; don't format these cells as numbers
+      #set_col_width(c(0.3, 0.6)) %>%
+      set_latex_float(value = "h!") %>%
+      #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
+      set_bottom_padding(row = 1:5, col= 1:4, 12) %>%
+      set_top_padding(row = 1:5, col = 1:4, 12) %>%
+      #set_row_height(c(0.02, 0.2, 0.2)) %>%
+      set_all_borders(brdr(1, "solid", "black"))
+      #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
+
+tab1.1
+```
+
+Epipedon:                                                                     Explain:
+
+$$\\[0.5in]$$
+
+Diagnostic Subsurface:                                              Explain:
+
+$$\\[0.5in]$$
+
+Soil Order:                                                                    Explain:
+
+$$\\[0.5in]$$
+
+Soil Suborder:                                                              Explain:
+
+## INVESTIGATION B: Location of Soil Orders
+
+Use the iPads in the lab to label the major soil order present at each boxed location in the U.S. (i.e. put the best choice of a soil order - using the numbers below - at that location in the box). There may be more than one location for some Orders and some locations may have more than one dominant Order -- just pick the most obvious one.
+
+![Soil Orders in the USA](usa-soil-orders.png){#fig-usa}
+
+```{r, echo = FALSE, message = FALSE, warning = FALSE}
+library(huxtable)
+library(dplyr)
+
+################
+## BUILD TABLE
+################
+Alfisols <- c("2. Andisols", "3. Aridisols", "4. Entisols", "5. Gelisols", "6. Histisols")
+Inceptisols <- c("8. Mollisols", "9. Oxisols", "10. Spodosols", "11. Ultisols", "12. Vertisols")
+
+alfisolinceptisol <- data.frame(Alfisols, Inceptisols)
+colnames(alfisolinceptisol) = c("1. Alfisols", "7. Inceptisols")
 
 col.num = 2
 row.num = 6 #including header
@@ -217,18 +619,18 @@ row.num = 6 #including header
 ################
 ## SET AS HUXTABLE TYPE
 ################
-facilitysuitable_ht <- as_hux(facilitysuitable)
+alfisolinceptisol_ht <- as_hux(alfisolinceptisol)
 
 ################
 ## SET FORMATTING
 ################
 #NOTE: only thing you really need to mess with down here is the padding. If you need extra row height, keep them - if not, just put a hastag in front of them
 
-tab1.1 = facilitysuitable_ht %>% 
+tab1.1 = alfisolinceptisol_ht %>% 
       set_all_padding(4) %>% 
       set_outer_padding(0) %>% 
-      set_number_format(0) %>% #this tells it how many decimals to print after any numbers
-      set_bold(row = 1, col = everywhere) %>% #make header row bold
+      #set_number_format(0) %>% #this tells it how many decimals to print after any numbers
+      #set_bold(row = 1, col = everywhere) %>% #make header row bold
       #set_bottom_border(row = 1, col = everywhere) %>% # probably dont need this because you set all borders below
       set_width(0.9) %>% #; 1 == full width
       set_align(row = 1:row.num, col = 1:col.num, value = 'center') %>%
@@ -237,11 +639,77 @@ tab1.1 = facilitysuitable_ht %>%
       #set_col_width(c(0.3, 0.6)) %>%
       set_latex_float(value = "h!") %>%
       #set_row_height(1:3, c(0.02, 0.2, 0.2)) %>%
-      set_bottom_padding(row = 2:6, col= 1:2, 20) %>%
-      set_top_padding(row = 2:6, col = 1:2, 20) %>%
+      #set_bottom_padding(row = 1:6, col= 1:2, 20) %>%
+      #set_top_padding(row = 2:3, col = 1:2, 60) %>%
       #set_row_height(c(0.02, 0.2, 0.2)) %>%
-      set_all_borders(brdr(1, "solid", "black"))
+      set_all_borders(brdr(0, "solid", "black"))
       #set_caption("Pots of jam for sale") # this is if we want a caption - I don't think we need any captions but leaving it here just in case
 
 tab1.1
 ```
+
+{{< pagebreak >}}
+
+## INVESTIGATION C: Nomenclature
+
+There are twelve soil orders at the highest hierarchical level of soil taxonomy. The names for these orders relate to Greek, Latin, or other root words that reveal something about the soil. Fifty-four suborders are recognized at the next level of classification. There are over 200 great groups and more than 1,100 subgroups. Soil families have similar physical and chemical properties that affect their response to management. The lowest category -- soil series -- is usually named after a geographic feature in the region in which it was originally found and described. The taxonomic class includes the prefix plus all the following syllables, e.g., a Great Group would be "Haplosaprists", not just the prefix "Haplo-". To help you recognize syllables, remember familiar descriptive terms like sapric, hemic, mesic, ustic, udic, aquic. In addition, look for the prefixes hapl- (simple), orth- (central), epi- (above), argi- (clay) and psamm- (sandy).
+
+Answer the following questions about soil names. Two examples are provided below.
+
+**EXAMPLE:** Name the order and suborder for the Okeechobee soil (Euic, hyperthermic, Hemic Haplosaprists).
+
+|       Order - *Histosol*; Suborder: *Saprist*
+
+**EXAMPLE:** List two characteristics of the Okeechobee based on the suborder name.
+
+|       *Large accumulation of organic materials Sapric organic materials (well decomposed)*
+
+$$\\[0.05in]$$
+
+1\. Name the family for the Clarion soil (Fine-loamy, mixed, mesic, Typic Hapludolls).
+
+$$\\[0.1in]$$
+
+2a. Name the order and suborder for the Fargo soil (Fine, smectitic, frigid, Typic Epiaquerts).
+
+$$\\[0.1in]$$
+
+2b. Name one characteristic of the Fargo based on the suborder name.
+
+$$\\[0.1in]$$
+
+2c. Look at the *family* name of the Fargo -- what property of this soil might you predict based on the properties of the dominant mineral?
+
+$$\\[0.1in]$$
+
+3a. Name the order and suborder for the Lester soil (Fine-loamy, mixed, mesic, Mollic Hapludalfs).
+
+$$\\[0.1in]$$
+
+3b. Name one characteristic of the Lester based on the suborder name.
+
+$$\\[0.1in]$$
+
+4a. Name the order and suborder for the Hubbard soil (Sandy, mixed, frigid, Entic Hapludolls).
+
+$$\\[0.1in]$$
+
+4b. List two characteristics of the Hubbard based on the suborder name.
+
+$$\\[0.1in]$$
+
+5\. Name the order and suborder for the Omega soil (Sandy, mixed, frigid, Typic Haplorthods).
+
+$$\\[0.1in]$$
+
+6\. Name the suborder for the Rifle soil (Euic, frigid, Typic Haplohemists).
+
+$$\\[0.1in]$$
+
+7\. Name the soil order for the Ves soil (Fine-loamy, mixed, mesic, Calcic Hapludolls).
+
+$$\\[0.1in]$$
+
+8\. Name the soil order for the Valentine soil (Mixed, mesic, Typic Ustipsamments).
+
+$$\\[0.1in]$$

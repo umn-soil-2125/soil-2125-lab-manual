@@ -6,23 +6,22 @@ project:
 book:
   title: "Soil 2125 Laboratory Manual - pdf edition"
   author: "Nic Jelinski and Nora Pearson"
-  date: "10JAN2026"
+  date: "31DEC2026"
   chapters:
     - index.qmd
-    - laboratory-1-updated.qmd
-    - laboratory-2-updated.qmd
+    - laboratory-1.qmd
+    - laboratory-2.qmd
     - laboratory-3.qmd
     - laboratory-4.qmd
     - laboratory-5.qmd
-    - laboratory-6a.qmd
-    - bio-lab-combined-2026.qmd
-    - laboratory-6b.qmd
+    - laboratory-6.qmd
     - laboratory-7.qmd
     - laboratory-8.qmd
     - laboratory-9.qmd
     - laboratory-10.qmd
     - laboratory-11.qmd
     - laboratory-12.qmd
+    - laboratory-13.qmd
     #- summary.qmd
     #- references.qmd
 
@@ -44,7 +43,7 @@ format:
     toc: true
     number-sections: true
     number-depth: 3
-    colorlinks: true
+    colorlinks: false
     pagestyle: headings
 
 editor: visual
